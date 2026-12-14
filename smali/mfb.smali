@@ -1,0 +1,172 @@
+.class public final Lmfb;
+.super Lcom/google/android/gms/common/internal/a;
+.source "r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d"
+
+
+# instance fields
+.field public final y:Landroid/os/Bundle;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;Landroid/os/Looper;Ljk0;Lvdb;Lvdb;)V
+    .locals 8
+
+    .line 1
+    const/16 v3, 0xdf
+
+    .line 3
+    const/4 v7, 0x0
+
+    .line 4
+    move-object v0, p0
+
+    .line 5
+    move-object v1, p1
+
+    .line 6
+    move-object v2, p2
+
+    .line 7
+    move-object v4, p3
+
+    .line 8
+    move-object v5, p4
+
+    .line 9
+    move-object v6, p5
+
+    .line 10
+    invoke-direct/range {v0 .. v7}, Lcom/google/android/gms/common/internal/a;-><init>(Landroid/content/Context;Landroid/os/Looper;ILjk0;Lky4;Lly4;I)V
+
+    .line 13
+    new-instance p0, Landroid/os/Bundle;
+
+    .line 15
+    invoke-direct {p0}, Landroid/os/Bundle;-><init>()V
+
+    .line 18
+    iput-object p0, v0, Lmfb;->y:Landroid/os/Bundle;
+
+    .line 20
+    return-void
+.end method
+
+
+# virtual methods
+.method public final h()I
+    .locals 0
+
+    .line 1
+    const p0, 0x1110e58
+
+    .line 4
+    return p0
+.end method
+
+.method public final m(Landroid/os/IBinder;)Landroid/os/IInterface;
+    .locals 2
+
+    .line 1
+    if-nez p1, :cond_0
+
+    .line 3
+    const/4 p0, 0x0
+
+    .line 4
+    return-object p0
+
+    .line 5
+    :cond_0
+    const-string p0, "com.google.android.gms.auth.api.identity.internal.ICredentialSavingService"
+
+    .line 7
+    invoke-interface {p1, p0}, Landroid/os/IBinder;->queryLocalInterface(Ljava/lang/String;)Landroid/os/IInterface;
+
+    .line 10
+    move-result-object v0
+
+    .line 11
+    instance-of v1, v0, Lsfb;
+
+    .line 13
+    if-eqz v1, :cond_1
+
+    .line 15
+    check-cast v0, Lsfb;
+
+    .line 17
+    return-object v0
+
+    .line 18
+    :cond_1
+    new-instance v0, Lsfb;
+
+    .line 20
+    const/4 v1, 0x1
+
+    .line 21
+    invoke-direct {v0, p1, p0, v1}, Lpdb;-><init>(Landroid/os/IBinder;Ljava/lang/String;I)V
+
+    .line 24
+    return-object v0
+.end method
+
+.method public final o()[Lbb4;
+    .locals 0
+
+    .line 1
+    sget-object p0, Lybb;->b0:[Lbb4;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public final p()Landroid/os/Bundle;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lmfb;->y:Landroid/os/Bundle;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public final r()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "com.google.android.gms.auth.api.identity.internal.ICredentialSavingService"
+
+    .line 3
+    return-object p0
+.end method
+
+.method public final s()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "com.google.android.gms.auth.api.identity.service.credentialsaving.START"
+
+    .line 3
+    return-object p0
+.end method
+
+.method public final t()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final u()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method

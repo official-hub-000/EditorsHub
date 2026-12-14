@@ -1,0 +1,10 @@
+package defpackage;
+
+import java.util.Map;
+
+/* JADX INFO: compiled from: r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class kc7 {
+    public static final Map a = zp6.P(new w08("ADBE Gaussian Blur 2", "Gaussian Blur"), new w08("VIDEOCOPILOT 3DArray", "Element"), new w08("ADBE Brightness & Contrast 2", "Brightness & Contrast"), new w08("ADBE Unsharp Mask2", "Unsharp Mask"), new w08("BCC3Unsharp Mask", "BCC Unsharp Mask"), new w08("ADBE Tile", "Motion Tile"), new w08("ADBE Threshold2", "Threshold"), new w08("VISINF Grain Implant", "Add Grain"), new w08("ADBE Easy Levels2", "Levels"), new w08("ADBE AudSpect", "Audio Spectrum"), new w08("ADBE AudWave", "Audio Waveform"), new w08("ADBE 4ColorGradient", "4-Color Gradient"), new w08("ADBE HUE SATURATION", "Hue/Saturation"), new w08("BCC3Directional Blur", "BCC Directional Blur"), new w08("BCC Magic Sharp", "BCC Magic Sharp"), new w08("BCC3Drop Shadow", "BCC Drop Shadow"), new w08("BCC6LensBlur", "BCC Lens Blur"), new w08("ADBE Exposure2", "Exposure"), new w08("ADBE Geometry2", "Transform"), new w08("ADBE CurvesCustom", "Curves"), new w08("PEDG", "Deep Glow"), new w08("Videocopilot Twitch", "Twitch"), new w08("KO_BandFillBasic", "KO BandFillBasic"), new w08("VIDEOCOPILOT HeatDistortion", "Heat Distortion"), new w08("PC_Aurora", "Aurora"), new w08("YY_ShockRing/1/AndrewY_678FCDA", "YY_ShockRing"), new w08("PEGR", "Crate's Godrays"), new w08("PEDX", "Displacer Pro"), new w08("Universe_Distort_Holomatrix", "Universe Holomatrix II"), new w08("BCC33D Image Shatter", "BCC 3D Image Shatter"), new w08("CSpice Glitchify", "Glitchify"), new w08("BCC3Rain", "BCC Rain"), new w08("PESS3", "Shadow Studio 3"), new w08("Grape_VoxPattern", "Vox Pattern"), new w08("9IBR ToneCraft", "ToneCraft"), new w08("PSSVXSRT", "Voxel Sorter"), new w08("Loophouse Cosmic", "Cosmic"), new w08("ADBE Signal", "Signal"));
+    public static final d4a b = new d4a(new iz6(13));
+}

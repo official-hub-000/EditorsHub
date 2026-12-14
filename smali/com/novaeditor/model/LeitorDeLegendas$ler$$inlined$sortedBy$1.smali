@@ -1,0 +1,83 @@
+.class public final Lcom/novaeditor/model/LeitorDeLegendas$ler$$inlined$sortedBy$1;
+.super Ljava/lang/Object;
+.source "r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d"
+
+# interfaces
+.implements Ljava/util/Comparator;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/novaeditor/model/LeitorDeLegendas;->ler(Ljava/lang/String;)Ljava/util/List;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Ljava/util/Comparator;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;TT;)I"
+        }
+    .end annotation
+
+    .line 1
+    check-cast p1, Lj66;
+
+    .line 3
+    iget-wide p0, p1, Lj66;->a:D
+
+    .line 5
+    invoke-static {p0, p1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+
+    .line 8
+    move-result-object p0
+
+    .line 9
+    check-cast p2, Lj66;
+
+    .line 11
+    iget-wide p1, p2, Lj66;->a:D
+
+    .line 13
+    invoke-static {p1, p2}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+
+    .line 16
+    move-result-object p1
+
+    .line 17
+    invoke-interface {p0, p1}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
+
+    .line 20
+    move-result p0
+
+    .line 21
+    return p0
+.end method

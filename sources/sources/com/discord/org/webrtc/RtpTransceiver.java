@@ -1,0 +1,191 @@
+package com.discord.org.webrtc;
+
+import defpackage.mm7;
+import defpackage.o8;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d */
+/* JADX INFO: loaded from: classes.dex */
+public class RtpTransceiver {
+    private RtpReceiver cachedReceiver;
+    private RtpSender cachedSender;
+    private long nativeRtpTransceiver;
+
+    /* JADX INFO: compiled from: r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d */
+    public enum RtpTransceiverDirection {
+        SEND_RECV(0),
+        SEND_ONLY(1),
+        RECV_ONLY(2),
+        INACTIVE(3),
+        STOPPED(4);
+
+        private final int nativeIndex;
+
+        RtpTransceiverDirection(int i) {
+            this.nativeIndex = i;
+        }
+
+        @CalledByNative("RtpTransceiverDirection")
+        public static RtpTransceiverDirection fromNativeIndex(int i) {
+            for (RtpTransceiverDirection rtpTransceiverDirection : values()) {
+                if (rtpTransceiverDirection.getNativeIndex() == i) {
+                    return rtpTransceiverDirection;
+                }
+            }
+            o8.n(mm7.l(i, "Uknown native RtpTransceiverDirection type"));
+            return null;
+        }
+
+        @CalledByNative("RtpTransceiverDirection")
+        public int getNativeIndex() {
+            return this.nativeIndex;
+        }
+    }
+
+    @CalledByNative
+    public RtpTransceiver(long j) {
+        this.nativeRtpTransceiver = j;
+        this.cachedSender = nativeGetSender(j);
+        this.cachedReceiver = nativeGetReceiver(j);
+    }
+
+    private void checkRtpTransceiverExists() {
+        if (this.nativeRtpTransceiver != 0) {
+            return;
+        }
+        o8.p("RtpTransceiver has been disposed.");
+    }
+
+    private static native RtpTransceiverDirection nativeCurrentDirection(long j);
+
+    private static native RtpTransceiverDirection nativeDirection(long j);
+
+    private static native MediaStreamTrack.MediaType nativeGetMediaType(long j);
+
+    private static native String nativeGetMid(long j);
+
+    private static native RtpReceiver nativeGetReceiver(long j);
+
+    private static native RtpSender nativeGetSender(long j);
+
+    private static native RtcError nativeSetCodecPreferences(long j, List<RtpCapabilities.CodecCapability> list);
+
+    private static native boolean nativeSetDirection(long j, RtpTransceiverDirection rtpTransceiverDirection);
+
+    private static native void nativeStopInternal(long j);
+
+    private static native void nativeStopStandard(long j);
+
+    private static native boolean nativeStopped(long j);
+
+    @CalledByNative
+    public void dispose() {
+        checkRtpTransceiverExists();
+        this.cachedSender.dispose();
+        this.cachedReceiver.dispose();
+        JniCommon.nativeReleaseRef(this.nativeRtpTransceiver);
+        this.nativeRtpTransceiver = 0L;
+    }
+
+    public RtpTransceiverDirection getCurrentDirection() {
+        checkRtpTransceiverExists();
+        return nativeCurrentDirection(this.nativeRtpTransceiver);
+    }
+
+    public RtpTransceiverDirection getDirection() {
+        checkRtpTransceiverExists();
+        return nativeDirection(this.nativeRtpTransceiver);
+    }
+
+    public MediaStreamTrack.MediaType getMediaType() {
+        checkRtpTransceiverExists();
+        return nativeGetMediaType(this.nativeRtpTransceiver);
+    }
+
+    public String getMid() {
+        checkRtpTransceiverExists();
+        return nativeGetMid(this.nativeRtpTransceiver);
+    }
+
+    public RtpReceiver getReceiver() {
+        return this.cachedReceiver;
+    }
+
+    public RtpSender getSender() {
+        return this.cachedSender;
+    }
+
+    public boolean isStopped() {
+        checkRtpTransceiverExists();
+        return nativeStopped(this.nativeRtpTransceiver);
+    }
+
+    public RtcError setCodecPreferences(List<RtpCapabilities.CodecCapability> list) {
+        checkRtpTransceiverExists();
+        return nativeSetCodecPreferences(this.nativeRtpTransceiver, list);
+    }
+
+    public boolean setDirection(RtpTransceiverDirection rtpTransceiverDirection) {
+        checkRtpTransceiverExists();
+        return nativeSetDirection(this.nativeRtpTransceiver, rtpTransceiverDirection);
+    }
+
+    public void stop() {
+        checkRtpTransceiverExists();
+        nativeStopInternal(this.nativeRtpTransceiver);
+    }
+
+    public void stopInternal() {
+        checkRtpTransceiverExists();
+        nativeStopInternal(this.nativeRtpTransceiver);
+    }
+
+    public void stopStandard() {
+        checkRtpTransceiverExists();
+        nativeStopStandard(this.nativeRtpTransceiver);
+    }
+
+    /* JADX INFO: compiled from: r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d */
+    public static final class RtpTransceiverInit {
+        private final RtpTransceiverDirection direction;
+        private final List<RtpParameters.Encoding> sendEncodings;
+        private final List<String> streamIds;
+
+        public RtpTransceiverInit(RtpTransceiverDirection rtpTransceiverDirection, List<String> list, List<RtpParameters.Encoding> list2) {
+            this.direction = rtpTransceiverDirection;
+            this.streamIds = new ArrayList(list);
+            this.sendEncodings = new ArrayList(list2);
+        }
+
+        @CalledByNative("RtpTransceiverInit")
+        public int getDirectionNativeIndex() {
+            return this.direction.getNativeIndex();
+        }
+
+        @CalledByNative("RtpTransceiverInit")
+        public List<RtpParameters.Encoding> getSendEncodings() {
+            return new ArrayList(this.sendEncodings);
+        }
+
+        @CalledByNative("RtpTransceiverInit")
+        public List<String> getStreamIds() {
+            return new ArrayList(this.streamIds);
+        }
+
+        /* JADX WARN: Illegal instructions before constructor call */
+        public RtpTransceiverInit(RtpTransceiverDirection rtpTransceiverDirection) {
+            List list = Collections.EMPTY_LIST;
+            this(rtpTransceiverDirection, list, list);
+        }
+
+        public RtpTransceiverInit(RtpTransceiverDirection rtpTransceiverDirection, List<String> list) {
+            this(rtpTransceiverDirection, list, Collections.EMPTY_LIST);
+        }
+
+        public RtpTransceiverInit() {
+            this(RtpTransceiverDirection.SEND_RECV);
+        }
+    }
+}

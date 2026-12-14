@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  S_WarpPuddle (Sapphire) — aproximação por melhor esforço.
+
+  AVISO HONESTO: não é um porte medido (compare com o comentário de
+  sapphire-warp-bubble.xml, que leu a DLL de verdade no Ghidra e conferiu no
+  After Effects). O plugin real não estava disponível nesta sessão. O que
+  segue é uma reconstrução plausível de "bolha de poça": uma lente
+  convexa/concava centrada num ponto, com ondulações concêntricas por cima —
+  como uma gota caindo numa poça — e um giro opcional que torce a lente.
+-->
+<effect
+    id="nova.effect.swarppuddle"
+    name="S_WarpPuddle"
+    name-en="S_WarpPuddle"
+    desc="Ondula a imagem como uma poça: uma lente no centro, com ondas concêntricas por cima. Aproximação, não um porte medido."
+    desc-en="Warps the layer like a puddle: a lens at the centre with concentric ripples on top. Best-effort approximation, not a measured port."
+    category="distort"
+    tags="s_warppuddle,warp puddle,puddle,poça,agua,lente,sapphire,boris,distorcer,ondular">
+
+    <params>
+        <texture id="inputImg" src="content" />
+
+        <point id="center" label="Centro" defaultX="0.5" defaultY="0.5" />
+
+        <slider id="radius" label="Raio"
+                default="0.5" min="0.02" max="1.5" step="0.01" />
+
+        <slider id="bulge" label="Força da lente"
+                default="0.4" min="-1.0" max="1.0" step="0.01" snap="0.0" />
+
+        <slider id="rippleAmount" label="Altura da onda"
+                default="0.4" min="0.0" max="2.0" step="0.01" snap="0.0" />
+
+        <slider id="rippleCount" label="Quantidade de anéis"
+                default="18.0" min="2.0" max="60.0" step="1.0" group="Avançado" />
+
+        <slider id="speed" label="Velocidade da onda"
+                default="1.0" min="-6.0" max="6.0" step="0.05" snap="0.0" group="Avançado" />
+
+        <slider id="twist" label="Giro"
+                default="0.0" min="-180.0" max="180.0" step="1.0" type="angle"
+                snap="0.0" group="Avançado" />
+    </params>
+
+    <shader><![CDATA[
+
+const float TAU = 6.28318530718;
+
+void main() {
+    vec2 toCenter = (acScreenNorm - center) * vec2(acAspect, 1.0);
+    float dist = length(toCenter);
+    float r = max(radius, 0.001);
+
+    // 1 no centro, 0 fora do raio — a "poça" só existe dentro deste círculo.
+    float inside = 1.0 - smoothstep(0.0, r, dist);
+
+    if (inside <= 0.0) {
+        fragColor = texture(inputImg, acScreenNorm);
+        return;
+    }
+
+    float norm = clamp(dist / r, 0.0, 1.0);
+
+    // A lente: perto do centro a amostra vem de mais perto (convexa, bulge >
+    // 0) ou de mais longe (concava, bulge < 0) do que o pixel real — é o
+    // mesmo truque do Pinch/Bulge, só que localizado dentro do raio da poça.
+    float lens = mix(1.0, 1.0 - bulge * (1.0 - norm), inside);
+
+    // A ondulação por cima, igual ao ripple.xml, mas só dentro do raio.
+    float wave = sin(dist * rippleCount - acTime * speed * TAU) * rippleAmount * 0.01 * inside;
+
+    vec2 dir = dist > 0.0001 ? toCenter / dist : vec2(0.0);
+
+    // O giro torce mais forte perto do centro (norm baixo) e desaparece na
+    // borda — como a água gira mais rápido perto do olho do redemoinho.
+    float angle = radians(twist) * (1.0 - norm) * inside;
+    float c = cos(angle);
+    float s = sin(angle);
+    vec2 twisted = mat2(c, -s, s, c) * dir;
+
+    vec2 warped = twisted * (dist * lens + wave);
+    vec2 sampleUv = warped / vec2(acAspect, 1.0) + center;
+
+    fragColor = texture(inputImg, clamp(sampleUv, 0.0, 1.0));
+}
+
+    ]]></shader>
+</effect>

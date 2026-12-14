@@ -1,0 +1,208 @@
+.class public Lorg/mozilla/javascript/ast/StringLiteral;
+.super Lorg/mozilla/javascript/ast/AstNode;
+.source "r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d"
+
+
+# instance fields
+.field private quoteChar:C
+
+.field private value:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Lorg/mozilla/javascript/ast/AstNode;-><init>()V
+
+    .line 4
+    const/16 v0, 0x29
+
+    .line 6
+    iput v0, p0, Lorg/mozilla/javascript/Node;->type:I
+
+    .line 8
+    return-void
+.end method
+
+.method public constructor <init>(I)V
+    .locals 0
+
+    .line 9
+    invoke-direct {p0, p1}, Lorg/mozilla/javascript/ast/AstNode;-><init>(I)V
+
+    const/16 p1, 0x29
+
+    .line 10
+    iput p1, p0, Lorg/mozilla/javascript/Node;->type:I
+
+    return-void
+.end method
+
+.method public constructor <init>(II)V
+    .locals 0
+
+    .line 11
+    invoke-direct {p0, p1, p2}, Lorg/mozilla/javascript/ast/AstNode;-><init>(II)V
+
+    const/16 p1, 0x29
+
+    .line 12
+    iput p1, p0, Lorg/mozilla/javascript/Node;->type:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getQuoteCharacter()C
+    .locals 0
+
+    .line 1
+    iget-char p0, p0, Lorg/mozilla/javascript/ast/StringLiteral;->quoteChar:C
+
+    .line 3
+    return p0
+.end method
+
+.method public getValue()Ljava/lang/String;
+    .locals 0
+
+    .line 31
+    iget-object p0, p0, Lorg/mozilla/javascript/ast/StringLiteral;->value:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public getValue(Z)Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    if-nez p1, :cond_0
+
+    .line 3
+    iget-object p0, p0, Lorg/mozilla/javascript/ast/StringLiteral;->value:Ljava/lang/String;
+
+    .line 5
+    return-object p0
+
+    .line 6
+    :cond_0
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    .line 8
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 11
+    iget-char v0, p0, Lorg/mozilla/javascript/ast/StringLiteral;->quoteChar:C
+
+    .line 13
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 16
+    iget-object v0, p0, Lorg/mozilla/javascript/ast/StringLiteral;->value:Ljava/lang/String;
+
+    .line 18
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 21
+    iget-char p0, p0, Lorg/mozilla/javascript/ast/StringLiteral;->quoteChar:C
+
+    .line 23
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 26
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 29
+    move-result-object p0
+
+    .line 30
+    return-object p0
+.end method
+
+.method public setQuoteCharacter(C)V
+    .locals 0
+
+    .line 1
+    iput-char p1, p0, Lorg/mozilla/javascript/ast/StringLiteral;->quoteChar:C
+
+    .line 3
+    return-void
+.end method
+
+.method public setValue(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Lorg/mozilla/javascript/ast/AstNode;->assertNotNull(Ljava/lang/Object;)V
+
+    .line 4
+    iput-object p1, p0, Lorg/mozilla/javascript/ast/StringLiteral;->value:Ljava/lang/String;
+
+    .line 6
+    return-void
+.end method
+
+.method public toSource(I)Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 3
+    invoke-virtual {p0, p1}, Lorg/mozilla/javascript/ast/AstNode;->makeIndent(I)Ljava/lang/String;
+
+    .line 6
+    move-result-object p1
+
+    .line 7
+    invoke-direct {v0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 10
+    iget-char p1, p0, Lorg/mozilla/javascript/ast/StringLiteral;->quoteChar:C
+
+    .line 12
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 15
+    iget-object p1, p0, Lorg/mozilla/javascript/ast/StringLiteral;->value:Ljava/lang/String;
+
+    .line 17
+    iget-char v1, p0, Lorg/mozilla/javascript/ast/StringLiteral;->quoteChar:C
+
+    .line 19
+    invoke-static {p1, v1}, Lorg/mozilla/javascript/ScriptRuntime;->escapeString(Ljava/lang/String;C)Ljava/lang/String;
+
+    .line 22
+    move-result-object p1
+
+    .line 23
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    iget-char p0, p0, Lorg/mozilla/javascript/ast/StringLiteral;->quoteChar:C
+
+    .line 28
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 31
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 34
+    move-result-object p0
+
+    .line 35
+    return-object p0
+.end method
+
+.method public visit(Lorg/mozilla/javascript/ast/NodeVisitor;)V
+    .locals 0
+
+    .line 1
+    invoke-interface {p1, p0}, Lorg/mozilla/javascript/ast/NodeVisitor;->visit(Lorg/mozilla/javascript/ast/AstNode;)Z
+
+    .line 4
+    return-void
+.end method

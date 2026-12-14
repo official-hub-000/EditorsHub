@@ -1,0 +1,13171 @@
+package defpackage;
+
+import NextGentXSargent.dex13;
+import NextGentXSargent.dex2;
+import android.graphics.BlendMode;
+import android.graphics.PorterDuff;
+import android.view.KeyEvent;
+import android.view.accessibility.AccessibilityNodeInfo;
+import androidx.work.impl.WorkDatabase;
+import androidx.work.impl.WorkDatabase_Impl;
+import com.fasterxml.jackson.annotation.JsonProperty;
+import com.novaeditor.model.Layer;
+import com.novaeditor.model.Project;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import org.mozilla.javascript.Token;
+
+/* JADX INFO: compiled from: r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d */
+/* JADX INFO: loaded from: classes2.dex */
+public abstract class rl5 {
+    public static final fn1 A;
+    public static final fn1 B;
+    public static final fn1 B0;
+    public static final fn1 C;
+    public static final fn1 D;
+    public static final fn1 E;
+    public static final fn1 E0;
+    public static final fn1 F0;
+    public static final fn1 G0;
+    public static final fn1 H0;
+    public static final fn1 I0;
+    public static final fn1 K0;
+    public static final fn1 L0;
+    public static final fn1 M0;
+    public static final fn1 O;
+    public static final fn1 P;
+    public static final fn1 R;
+    public static final fn1 S;
+    public static final fn1 T;
+    public static final fn1 U;
+    public static kd5 U0;
+    public static final fn1 V;
+    public static kd5 V0;
+    public static final fn1 W;
+    public static kd5 W0;
+    public static final fn1 X;
+    public static kd5 X0;
+    public static final fn1 Y;
+    public static final fn1 Z;
+    public static final fn1 a;
+    public static final fn1 a0;
+    public static final fn1 b;
+    public static final fn1 b0;
+    public static final fn1 c;
+    public static final fn1 c0;
+    public static final fn1 d;
+    public static final fn1 d0;
+    public static final fn1 e;
+    public static final fn1 e0;
+    public static final fn1 f;
+    public static final fn1 f0;
+    public static final fn1 g;
+    public static final fn1 g0;
+    public static final fn1 h;
+    public static final fn1 h0;
+    public static final fn1 i;
+    public static final fn1 i0;
+    public static final fn1 j;
+    public static final fn1 j0;
+    public static final fn1 k;
+    public static final fn1 l;
+    public static final fn1 l0;
+    public static final fn1 m;
+    public static final fn1 m0;
+    public static final fn1 n;
+    public static final fn1 n0;
+    public static final fn1 o;
+    public static final fn1 o0;
+    public static final fn1 p;
+    public static final fn1 p0;
+    public static final fn1 q;
+    public static final fn1 q0;
+    public static final fn1 r;
+    public static final fn1 s;
+    public static final fn1 s0;
+    public static final fn1 t;
+    public static final fn1 t0;
+    public static final fn1 u;
+    public static final fn1 u0;
+    public static final fn1 v;
+    public static final fn1 v0;
+    public static final fn1 w;
+    public static final fn1 w0;
+    public static final fn1 x;
+    public static final fn1 x0;
+    public static final fn1 y0;
+    public static final fn1 y = new fn1(-1818722506, false, new on1(7));
+    public static final fn1 z = new fn1(1963726419, false, new on1(8));
+    public static final fn1 F = new fn1(-481394817, false, new on1(15));
+    public static final fn1 G = new fn1(249668171, false, new on1(17));
+    public static final fn1 H = new fn1(1433604264, false, new on1(18));
+    public static final fn1 I = new fn1(-2021799574, false, new on1(19));
+    public static final fn1 J = new fn1(-837863481, false, new on1(20));
+    public static final fn1 K = new fn1(1185636070, false, new on1(21));
+    public static final fn1 L = new fn1(2025199528, false, new on1(22));
+    public static final fn1 M = new fn1(-1085831675, false, new on1(23));
+    public static final fn1 N = new fn1(-246268217, false, new on1(25));
+    public static final fn1 Q = new fn1(1839074455, false, new on1(29));
+    public static final fn1 k0 = new fn1(301701080, false, new mn1(10));
+    public static final fn1 r0 = new fn1(-79758893, false, new tn1(23));
+    public static final fn1 z0 = new fn1(121260042, false, new sn1(28));
+    public static final fn1 A0 = new fn1(-2070986448, false, new zn1(10));
+    public static final fn1 C0 = new fn1(692508041, false, new yn1(24));
+    public static final fn1 D0 = new fn1(-1117395544, false, new yn1(25));
+    public static final fn1 J0 = new fn1(280734690, false, new zn1(15));
+    public static final String[] N0 = {"eNrsvQuYJFd1oBmZVdXVXd2FZNBgNcYiLGPUGqtRZuSzPMKqZ3c1VKlLVSX1w3is6MyoqnBnZiSRkf3Q2uMabAzDagY+Y/gklsUajwd7vTNe5rMZGM1+phcM", "K+8Krcz6+7CHWfMYr194jMbDGoExtfHOyMyIG+fcvPGoHKW+Irvpruj869zzuOeee87muTMXuWMP/+LyzsKKVm+2OI47tbC8uMIXl5SGop5VxbostTTO77V2", "bmub40680Om0a/avf6ctqtuE55zO6a/B5+jfU9fffpHDv7KQv3T9+tGPQP7egf4y3t977t9+X0Z/f/Rre5fJLPk8kGV2Q+nImqy0OvwbePMpHTqWUV4hcoGy", "HNlQ5JbG5wH/4skPWl/6a8b+iodFALJMmd8JYDGWhr084mYp4OQiAP7FP9lx5XI5VpYiTi4CQC5/zOmS4RJgKeHkUgDqiyEbm+NybCxlnFwKALlwOweOYOJl", "qeDkUgTqiy2Xy7GyVHFyKcLkwtlyiZUlH2aTj9rvrwCwJO0r54ByyS42pFadA6yxuiUebhTBTHHcPbdb+pb5hv3MTKhcoPFY9s2ypkkq8RPw5v/+MwYsnM3Q", "+9kYLJkQFqivzJ5vizVZuxnOUmG0oOqe9zqIBeorp801Jrd2+XWlLpE/xau4VxsrImKWlZ0dqabxi125ofHnWvyGqIrNDoTlGJeCVx/LQrvduGmF7PzaI9tC", "4D5oYr63D5ooDu2DBp/jsxOKch9k7G2+9CT3Seg+yPNRucYT1/4qlCUP2wc9oP99vqVofEfSftT/n787Ufn67B6C/BSr/SkzlrHSu259q63TEP6+pWuv+k5P", "71714rDe2c/xzTzElX+YEjH5B/0jywq/1f7zz+z/k0CWPI7FeuaaeDPYgQNZxCnmLAKK5ciWJqoab0bvIZ9iXv/av+nuQYQYWAo4lpVWHUTCcbc+o7M87IZU", "cbAUUSwnNkRtD6IvB24iRf99XCwlFMskT2PA4mIpo1iylr6cUaW3daVW7WZwrHsHAyOuR5eP3u15v8NnD+JlqeBYDH0hktgs0y+wZzGfSWKpolgyLgd/RWzV", "O8Fy4bjb2dDcbr9nLONIYpnDyWVdvCE3u01+VZJ397RguZzbYUPy0/a7IZPMl8lyyeP8ftbSweWuKhoZe/5UU2405I5UU3Qh3euVC6PcSdf+fBN/Zj8zS2DJ", "07Cc39nR421fkt4aG/n17hcslu/cabNwISw4v5/d3pNrV1tSpxO2Z8+w4bntafsXxuecCGEpIG2ysqORURy57LOByXjf94f37F4WnN+fOtfqyHXJ2kOF+jg3", "WR8TC87vT53vaiAYg0U4ED4QKwvO708yU+woWHB+f2K1K+k7Wk1S20rDNMvBn+Iu+ys+lmpkcslk4pbL3PiwCDi/P70sd9oN8SZ/vm2e1JP3MRMMvAyGBef3", "p7cMIwYAMf/1CdO7xccijI8dEwqHnGXMcoYXxGvEIxArT/iKvV7O8BVv9csZGs8hpAwjzxlCX0Yc8mr9/Z3f0o4bvz/7qe85EsSSR7KsydekRkPhRWMPkTIW", "AcdyZKPb0hRebsmPy2KDuEJO6GHf/qNBOcMoWApULDtyK4SE4/7rf++yXI6HpYhjObGtirWaLGrKiDnDKFhKOJbMkths6/5W5q/Jna7YkB9/XI9UiXu7US37", "v1q23rPGJvEGiaWMY8kuNDRJ//x8U+x05Gbw8cWR97EhMffaGTuXc8M/n+OwVHAsM2YmR7TMWF8ORL63/7TgJ+bRH/3MXzxmvq98aJ5b/HaARSSwVJEsdiYn", "lAX7+qzOYbB8RucwWAKtO4FlDrnG9Biq01FUKXx97LDIGoLyOTZLHun3s+uKekUPuXWVSU+M6rAg/X7moW5TUhW+JhpWTOJPibqjUXblmnJvVDA/3f9OYEH6", "fasuTtIdvyapLSWG3BSCpUDHInUALExyUwgWpN+fPt9+3HSVO4raFPn6PboFEwn700ycLCVKlrrX8xv/17BlM3ba2ThZkH5/Mv4dXAjLOO1PF1XjcMxI+5u3", "QFqaKnYGCvatPenkH/T2p5PPDe1PA57j3a9GvT/97FeOfg0abxvv3s8NZcmH+Nzet4Z8iO9nsDf9Sf1/PtB7x8jXu18NYnH+NhfGUmfA8iHrOQfP9z8PylIY", "3Ybs+/2fj/2P3/dtw9B/+atfMH//lc9+zay1c36f+4edr3r//jP3Wn/+7NwrPklcY+NkQ84oak3ilzYe4c9uPILzU/o38JtSqy6pcms3PCfs+tz9yWNP08jl", "paNf4l252J+7j2Wpq16TOkvdjqY0ifm6kNpa73MCknZpqq2V9KX38W/mzJ9R7o8//FoiixDK4ujb9NKe2GpJjR8h/POLrnyn/GOqSFnyoSzZzLHMJf39uPWt", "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"};
+    public static final oj1 O0 = oj1.j;
+    public static final cs9 P0 = cs9.j;
+    public static final oj1 Q0 = oj1.i;
+    public static final jva R0 = jva.i;
+    public static final cc9 S0 = new cc9();
+    public static final byte[] T0 = {6, 70, 70, 70, 41, 41, 69, 69, 9, 70, 70, 70, 70, 41, 41, 41, 41, 41, 41, 1, 1, 17, 16, 5, 70, 70, 70, 69, 0, 0, 32, 64, 2, 2, 6, 6, 6, 102, 102, 0};
+
+    static {
+        final int i2 = 26;
+        final int i3 = 0;
+        a = new fn1(759698998, false, new gb(i2));
+        final int i4 = 27;
+        b = new fn1(486633673, false, new gb(i4));
+        final int i5 = 2;
+        c = new fn1(-1193292544, false, new on1(i5));
+        final int i6 = 4;
+        d = new fn1(266659330, false, new on1(i6));
+        final int i7 = 16;
+        e = new fn1(-1325104161, false, new on1(i7));
+        final int i8 = 28;
+        f = new fn1(1379419563, false, new on1(i8));
+        final int i9 = 10;
+        g = new fn1(703062088, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i10 = i9;
+                axa axaVar = axa.a;
+                switch (i10) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i11 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i12 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i13 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        final int i10 = 21;
+        h = new fn1(583981988, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i11 = i10;
+                axa axaVar = axa.a;
+                switch (i11) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i12 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i13 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i14 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        i = new fn1(-1204896886, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i11 = i4;
+                axa axaVar = axa.a;
+                switch (i11) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i12 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i13 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i14 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        j = new fn1(-1881254361, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i11 = i8;
+                axa axaVar = axa.a;
+                switch (i11) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i12 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i13 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i14 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        final int i11 = 29;
+        k = new fn1(633512048, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i12 = i11;
+                axa axaVar = axa.a;
+                switch (i12) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i13 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i14 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i15 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        l = new fn1(1383815885, false, new qn1(i3));
+        final int i12 = 13;
+        m = new fn1(-174555436, false, new on1(i12));
+        final int i13 = 24;
+        n = new fn1(-582637327, false, new on1(i13));
+        final int i14 = 5;
+        o = new fn1(405194009, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i15 = i14;
+                axa axaVar = axa.a;
+                switch (i15) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i16 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i17 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i18 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        p = new fn1(1859104502, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i15 = i7;
+                axa axaVar = axa.a;
+                switch (i15) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i16 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i17 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i18 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        q = new fn1(1830591421, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i15 = i13;
+                axa axaVar = axa.a;
+                switch (i15) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i16 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i17 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i18 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        final int i15 = 1;
+        r = new fn1(505918106, false, new qn1(i15));
+        s = new fn1(-1950804401, false, new qn1(i5));
+        final int i16 = 3;
+        t = new fn1(-1200500564, false, new qn1(i16));
+        u = new fn1(-42647432, false, new qn1(i6));
+        v = new fn1(-555165803, false, new on1(i16));
+        w = new fn1(-930684969, false, new on1(i14));
+        final int i17 = 6;
+        x = new fn1(-1443203340, false, new on1(i17));
+        final int i18 = 9;
+        A = new fn1(1588207253, false, new on1(i18));
+        B = new fn1(1075688882, false, new on1(i9));
+        final int i19 = 11;
+        C = new fn1(-382119431, false, new on1(i19));
+        final int i20 = 12;
+        D = new fn1(700169716, false, new on1(i20));
+        final int i21 = 14;
+        E = new fn1(187651345, false, new on1(i21));
+        O = new fn1(937667876, false, new on1(i2));
+        P = new fn1(-328926972, false, new on1(i4));
+        R = new fn1(1972661366, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i3;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        S = new fn1(2106248277, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i15;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        T = new fn1(1001116567, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i5;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        U = new fn1(-2055132108, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i16;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        V = new fn1(-1642225901, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i6;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        W = new fn1(-2097099841, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i17;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        final int i22 = 7;
+        X = new fn1(937510620, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i22;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        final int i23 = 8;
+        Y = new fn1(515204008, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i23;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        Z = new fn1(493063045, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i18;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        a0 = new fn1(-628806908, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i19;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        b0 = new fn1(-1221581343, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i20;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        c0 = new fn1(-825248851, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i12;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        d0 = new fn1(749169482, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i21;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        final int i24 = 15;
+        e0 = new fn1(74890570, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i24;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        final int i25 = 17;
+        f0 = new fn1(-1301673962, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i25;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        final int i26 = 18;
+        g0 = new fn1(-114144141, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i26;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        final int i27 = 19;
+        h0 = new fn1(1660494133, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i27;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        final int i28 = 20;
+        i0 = new fn1(-1446943342, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i28;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        j0 = new fn1(-560132522, false, new mn1(i18));
+        final int i29 = 22;
+        l0 = new fn1(631421981, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i29;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        final int i30 = 23;
+        m0 = new fn1(2010833916, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i30;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        n0 = new fn1(-1999115921, false, new mn1(i19));
+        o0 = new fn1(-1511068815, false, new mn1(i20));
+        final int i31 = 25;
+        p0 = new fn1(321674486, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i31;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        q0 = new fn1(-1498327929, false, new ws4() { // from class: pn1
+            @Override // defpackage.ws4
+            public final Object invoke(Object obj, Object obj2) {
+                int i110 = i2;
+                axa axaVar = axa.a;
+                switch (i110) {
+                    case 0:
+                        bp1 bp1Var = (bp1) obj;
+                        int iIntValue = ((Integer) obj2).intValue();
+                        vu4 vu4Var = (vu4) bp1Var;
+                        if (!vu4Var.W(iIntValue & 1, (iIntValue & 3) != 2)) {
+                            vu4Var.Z();
+                        } else {
+                            kd5 kd5VarC = oa1.e;
+                            if (kd5VarC == null) {
+                                jd5 jd5Var = new jd5("Filled.FileCopy", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i111 = b0b.a;
+                                bx9 bx9Var = new bx9(hi1.b);
+                                o98 o98VarL = u51.l(16.0f, 1.0f, 4.0f, 1.0f);
+                                o98VarL.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+                                o98VarL.p(14.0f);
+                                o98VarL.g(2.0f);
+                                o98VarL.h(4.0f, 3.0f);
+                                o98VarL.g(12.0f);
+                                o98VarL.h(16.0f, 1.0f);
+                                o98VarL.c();
+                                o98VarL.j(15.0f, 5.0f);
+                                o98VarL.i(6.0f, 6.0f);
+                                o98VarL.p(10.0f);
+                                o98VarL.e(0.0f, 1.1f, -0.9f, 2.0f, -2.0f, 2.0f);
+                                o98VarL.h(7.99f, 23.0f);
+                                o98VarL.d(6.89f, 23.0f, 6.0f, 22.1f, 6.0f, 21.0f);
+                                o98VarL.i(0.01f, -14.0f);
+                                o98VarL.e(0.0f, -1.1f, 0.89f, -2.0f, 1.99f, -2.0f);
+                                o98VarL.g(7.0f);
+                                o98VarL.c();
+                                o98VarL.j(14.0f, 12.0f);
+                                o98VarL.g(5.5f);
+                                u51.w(o98VarL, 14.0f, 6.5f, 14.0f, 12.0f);
+                                jd5.b(jd5Var, o98VarL.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC = jd5Var.c();
+                                oa1.e = kd5VarC;
+                            }
+                            xb5.a(kd5VarC, null, null, 0L, vu4Var, 48, 12);
+                        }
+                        break;
+                    case 1:
+                        bp1 bp1Var2 = (bp1) obj;
+                        int iIntValue2 = ((Integer) obj2).intValue();
+                        vu4 vu4Var2 = (vu4) bp1Var2;
+                        if (!vu4Var2.W(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                            vu4Var2.Z();
+                        } else {
+                            xb5.a(nx1.U(), null, null, 0L, vu4Var2, 48, 12);
+                        }
+                        break;
+                    case 2:
+                        bp1 bp1Var3 = (bp1) obj;
+                        int iIntValue3 = ((Integer) obj2).intValue();
+                        vu4 vu4Var3 = (vu4) bp1Var3;
+                        if (!vu4Var3.W(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                            vu4Var3.Z();
+                        } else {
+                            pha.b(xra.a.f("Colar Estilo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var3, 0, 0, 262142);
+                        }
+                        break;
+                    case 3:
+                        bp1 bp1Var4 = (bp1) obj;
+                        int iIntValue4 = ((Integer) obj2).intValue();
+                        vu4 vu4Var4 = (vu4) bp1Var4;
+                        if (!vu4Var4.W(iIntValue4 & 1, (iIntValue4 & 3) != 2)) {
+                            vu4Var4.Z();
+                        } else {
+                            kd5 kd5VarC2 = px1.d;
+                            if (kd5VarC2 == null) {
+                                jd5 jd5Var2 = new jd5("Filled.FormatPaint", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i112 = b0b.a;
+                                bx9 bx9Var2 = new bx9(hi1.b);
+                                o98 o98Var = new o98();
+                                o98Var.j(18.0f, 4.0f);
+                                o98Var.o(3.0f);
+                                o98Var.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+                                o98Var.f(5.0f);
+                                o98Var.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(12.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.o(6.0f);
+                                o98Var.g(1.0f);
+                                o98Var.p(4.0f);
+                                o98Var.f(9.0f);
+                                o98Var.p(11.0f);
+                                o98Var.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+                                o98Var.g(2.0f);
+                                o98Var.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+                                o98Var.p(-9.0f);
+                                o98Var.g(8.0f);
+                                o98Var.o(4.0f);
+                                o98Var.g(-3.0f);
+                                o98Var.c();
+                                jd5.b(jd5Var2, o98Var.a, 0, bx9Var2, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC2 = jd5Var2.c();
+                                px1.d = kd5VarC2;
+                            }
+                            xb5.a(kd5VarC2, null, null, 0L, vu4Var4, 48, 12);
+                        }
+                        break;
+                    case 4:
+                        bp1 bp1Var5 = (bp1) obj;
+                        int iIntValue5 = ((Integer) obj2).intValue();
+                        vu4 vu4Var5 = (vu4) bp1Var5;
+                        if (!vu4Var5.W(iIntValue5 & 1, (iIntValue5 & 3) != 2)) {
+                            vu4Var5.Z();
+                        } else {
+                            xb5.a(iy1.Z(), null, null, 0L, vu4Var5, 48, 12);
+                        }
+                        break;
+                    case 5:
+                        bp1 bp1Var6 = (bp1) obj;
+                        int iIntValue6 = ((Integer) obj2).intValue();
+                        vu4 vu4Var6 = (vu4) bp1Var6;
+                        if (!vu4Var6.W(iIntValue6 & 1, (iIntValue6 & 3) != 2)) {
+                            vu4Var6.Z();
+                        } else {
+                            pha.b(xra.a.f("Virar grupo comum"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var6, 0, 0, 262142);
+                        }
+                        break;
+                    case 6:
+                        bp1 bp1Var7 = (bp1) obj;
+                        int iIntValue7 = ((Integer) obj2).intValue();
+                        vu4 vu4Var7 = (vu4) bp1Var7;
+                        if (!vu4Var7.W(iIntValue7 & 1, (iIntValue7 & 3) != 2)) {
+                            vu4Var7.Z();
+                        } else {
+                            pha.b(xra.a.f("Substituir mídia"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var7, 0, 0, 262142);
+                        }
+                        break;
+                    case 7:
+                        bp1 bp1Var8 = (bp1) obj;
+                        int iIntValue8 = ((Integer) obj2).intValue();
+                        vu4 vu4Var8 = (vu4) bp1Var8;
+                        if (!vu4Var8.W(iIntValue8 & 1, (iIntValue8 & 3) != 2)) {
+                            vu4Var8.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var8, 48, 12);
+                        }
+                        break;
+                    case 8:
+                        bp1 bp1Var9 = (bp1) obj;
+                        int iIntValue9 = ((Integer) obj2).intValue();
+                        vu4 vu4Var9 = (vu4) bp1Var9;
+                        if (!vu4Var9.W(iIntValue9 & 1, (iIntValue9 & 3) != 2)) {
+                            vu4Var9.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var9, 0, 0, 262142);
+                        }
+                        break;
+                    case 9:
+                        bp1 bp1Var10 = (bp1) obj;
+                        int iIntValue10 = ((Integer) obj2).intValue();
+                        vu4 vu4Var10 = (vu4) bp1Var10;
+                        if (!vu4Var10.W(iIntValue10 & 1, (iIntValue10 & 3) != 2)) {
+                            vu4Var10.Z();
+                        } else {
+                            xb5.a(ct.i(), null, null, 0L, vu4Var10, 48, 12);
+                        }
+                        break;
+                    case 10:
+                        bp1 bp1Var11 = (bp1) obj;
+                        int iIntValue11 = ((Integer) obj2).intValue();
+                        vu4 vu4Var11 = (vu4) bp1Var11;
+                        if (!vu4Var11.W(iIntValue11 & 1, (iIntValue11 & 3) != 2)) {
+                            vu4Var11.Z();
+                        } else {
+                            xb5.a(uk8.W(), null, null, ((nj1) vu4Var11.k(pj1.a)).a, vu4Var11, 48, 4);
+                        }
+                        break;
+                    case 11:
+                        bp1 bp1Var12 = (bp1) obj;
+                        int iIntValue12 = ((Integer) obj2).intValue();
+                        vu4 vu4Var12 = (vu4) bp1Var12;
+                        if (!vu4Var12.W(iIntValue12 & 1, (iIntValue12 & 3) != 2)) {
+                            vu4Var12.Z();
+                        } else {
+                            pha.b(xra.a.f("Inverter a seleção"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var12, 0, 0, 262142);
+                        }
+                        break;
+                    case 12:
+                        bp1 bp1Var13 = (bp1) obj;
+                        int iIntValue13 = ((Integer) obj2).intValue();
+                        vu4 vu4Var13 = (vu4) bp1Var13;
+                        if (!vu4Var13.W(iIntValue13 & 1, (iIntValue13 & 3) != 2)) {
+                            vu4Var13.Z();
+                        } else {
+                            xb5.a(al8.f0(), null, null, 0L, vu4Var13, 48, 12);
+                        }
+                        break;
+                    case 13:
+                        bp1 bp1Var14 = (bp1) obj;
+                        int iIntValue14 = ((Integer) obj2).intValue();
+                        vu4 vu4Var14 = (vu4) bp1Var14;
+                        if (!vu4Var14.W(iIntValue14 & 1, (iIntValue14 & 3) != 2)) {
+                            vu4Var14.Z();
+                        } else {
+                            pha.b(xra.a.f("Selecionar as camadas do mesmo tipo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var14, 0, 0, 262142);
+                        }
+                        break;
+                    case 14:
+                        bp1 bp1Var15 = (bp1) obj;
+                        int iIntValue15 = ((Integer) obj2).intValue();
+                        vu4 vu4Var15 = (vu4) bp1Var15;
+                        if (!vu4Var15.W(iIntValue15 & 1, (iIntValue15 & 3) != 2)) {
+                            vu4Var15.Z();
+                        } else {
+                            xb5.a(ct.l(), null, null, 0L, vu4Var15, 48, 12);
+                        }
+                        break;
+                    case 15:
+                        bp1 bp1Var16 = (bp1) obj;
+                        int iIntValue16 = ((Integer) obj2).intValue();
+                        vu4 vu4Var16 = (vu4) bp1Var16;
+                        if (!vu4Var16.W(iIntValue16 & 1, (iIntValue16 & 3) != 2)) {
+                            vu4Var16.Z();
+                        } else {
+                            xb5.a(nx1.V(), null, null, 0L, vu4Var16, 48, 12);
+                        }
+                        break;
+                    case 16:
+                        bp1 bp1Var17 = (bp1) obj;
+                        int iIntValue17 = ((Integer) obj2).intValue();
+                        vu4 vu4Var17 = (vu4) bp1Var17;
+                        if (!vu4Var17.W(iIntValue17 & 1, (iIntValue17 & 3) != 2)) {
+                            vu4Var17.Z();
+                        } else {
+                            jv2.m(yb5.f, ((nj1) vu4Var17.k(pj1.a)).s, vu4Var17, 6);
+                        }
+                        break;
+                    case 17:
+                        bp1 bp1Var18 = (bp1) obj;
+                        int iIntValue18 = ((Integer) obj2).intValue();
+                        vu4 vu4Var18 = (vu4) bp1Var18;
+                        if (!vu4Var18.W(iIntValue18 & 1, (iIntValue18 & 3) != 2)) {
+                            vu4Var18.Z();
+                        } else {
+                            pha.b(xra.a.f("Excluir as marcadas"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var18, 0, 0, 262142);
+                        }
+                        break;
+                    case 18:
+                        bp1 bp1Var19 = (bp1) obj;
+                        int iIntValue19 = ((Integer) obj2).intValue();
+                        vu4 vu4Var19 = (vu4) bp1Var19;
+                        if (!vu4Var19.W(iIntValue19 & 1, (iIntValue19 & 3) != 2)) {
+                            vu4Var19.Z();
+                        } else {
+                            xb5.a(dex2.N(), null, null, ((nj1) vu4Var19.k(pj1.a)).w, vu4Var19, 48, 4);
+                        }
+                        break;
+                    case 19:
+                        bp1 bp1Var20 = (bp1) obj;
+                        int iIntValue20 = ((Integer) obj2).intValue();
+                        vu4 vu4Var20 = (vu4) bp1Var20;
+                        if (!vu4Var20.W(iIntValue20 & 1, (iIntValue20 & 3) != 2)) {
+                            vu4Var20.Z();
+                        } else {
+                            pha.b(xra.a.f("Limpar a marcação"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var20, 0, 0, 262142);
+                        }
+                        break;
+                    case 20:
+                        bp1 bp1Var21 = (bp1) obj;
+                        int iIntValue21 = ((Integer) obj2).intValue();
+                        vu4 vu4Var21 = (vu4) bp1Var21;
+                        if (!vu4Var21.W(iIntValue21 & 1, (iIntValue21 & 3) != 2)) {
+                            vu4Var21.Z();
+                        } else {
+                            xb5.a(ybb.t(), null, null, 0L, vu4Var21, 48, 12);
+                        }
+                        break;
+                    case 21:
+                        bp1 bp1Var22 = (bp1) obj;
+                        int iIntValue22 = ((Integer) obj2).intValue();
+                        vu4 vu4Var22 = (vu4) bp1Var22;
+                        if (!vu4Var22.W(iIntValue22 & 1, (iIntValue22 & 3) != 2)) {
+                            vu4Var22.Z();
+                        } else {
+                            xb5.a(a8b.o(), null, null, d19.j(4294940672L), vu4Var22, 3120, 4);
+                        }
+                        break;
+                    case 22:
+                        bp1 bp1Var23 = (bp1) obj;
+                        int iIntValue23 = ((Integer) obj2).intValue();
+                        vu4 vu4Var23 = (vu4) bp1Var23;
+                        if (!vu4Var23.W(iIntValue23 & 1, (iIntValue23 & 3) != 2)) {
+                            vu4Var23.Z();
+                        } else {
+                            pha.b(xra.a.f("Explodir texto"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var23, 0, 0, 262142);
+                        }
+                        break;
+                    case 23:
+                        bp1 bp1Var24 = (bp1) obj;
+                        int iIntValue24 = ((Integer) obj2).intValue();
+                        vu4 vu4Var24 = (vu4) bp1Var24;
+                        if (!vu4Var24.W(iIntValue24 & 1, (iIntValue24 & 3) != 2)) {
+                            vu4Var24.Z();
+                        } else {
+                            xb5.a(ri8.q(), null, hu9.o(sz6.a, 24.0f), ((nj1) vu4Var24.k(pj1.a)).q, vu4Var24, 432, 0);
+                        }
+                        break;
+                    case 24:
+                        bp1 bp1Var25 = (bp1) obj;
+                        int iIntValue25 = ((Integer) obj2).intValue();
+                        vu4 vu4Var25 = (vu4) bp1Var25;
+                        if (!vu4Var25.W(iIntValue25 & 1, (iIntValue25 & 3) != 2)) {
+                            vu4Var25.Z();
+                        } else {
+                            pha.b(xra.a.f("Pré-renderizar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var25, 0, 0, 262142);
+                        }
+                        break;
+                    case 25:
+                        bp1 bp1Var26 = (bp1) obj;
+                        int iIntValue26 = ((Integer) obj2).intValue();
+                        vu4 vu4Var26 = (vu4) bp1Var26;
+                        if (!vu4Var26.W(iIntValue26 & 1, (iIntValue26 & 3) != 2)) {
+                            vu4Var26.Z();
+                        } else {
+                            pha.b(xra.a.f("Salvar como template"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var26, 0, 0, 262142);
+                        }
+                        break;
+                    case 26:
+                        bp1 bp1Var27 = (bp1) obj;
+                        int iIntValue27 = ((Integer) obj2).intValue();
+                        vu4 vu4Var27 = (vu4) bp1Var27;
+                        if (!vu4Var27.W(iIntValue27 & 1, (iIntValue27 & 3) != 2)) {
+                            vu4Var27.Z();
+                        } else {
+                            pha.b(xra.a.f("Nome"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var27, 0, 0, 262142);
+                        }
+                        break;
+                    case 27:
+                        bp1 bp1Var28 = (bp1) obj;
+                        int iIntValue28 = ((Integer) obj2).intValue();
+                        vu4 vu4Var28 = (vu4) bp1Var28;
+                        if (!vu4Var28.W(iIntValue28 & 1, (iIntValue28 & 3) != 2)) {
+                            vu4Var28.Z();
+                        } else {
+                            pha.b(xra.a.f("Exportar vídeo"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var28, 0, 0, 262142);
+                        }
+                        break;
+                    case 28:
+                        bp1 bp1Var29 = (bp1) obj;
+                        int iIntValue29 = ((Integer) obj2).intValue();
+                        vu4 vu4Var29 = (vu4) bp1Var29;
+                        if (!vu4Var29.W(iIntValue29 & 1, (iIntValue29 & 3) != 2)) {
+                            vu4Var29.Z();
+                        } else {
+                            kd5 kd5VarC3 = nw1.c;
+                            if (kd5VarC3 == null) {
+                                jd5 jd5Var3 = new jd5("Filled.FileDownload", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+                                int i113 = b0b.a;
+                                bx9 bx9Var3 = new bx9(hi1.b);
+                                o98 o98Var2 = new o98();
+                                o98Var2.j(19.0f, 9.0f);
+                                o98Var2.g(-4.0f);
+                                o98Var2.o(3.0f);
+                                o98Var2.f(9.0f);
+                                o98Var2.p(6.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.i(7.0f, 7.0f);
+                                o98Var2.i(7.0f, -7.0f);
+                                o98Var2.c();
+                                o98Var2.j(5.0f, 18.0f);
+                                o98Var2.p(2.0f);
+                                o98Var2.g(14.0f);
+                                o98Var2.p(-2.0f);
+                                o98Var2.f(5.0f);
+                                o98Var2.c();
+                                jd5.b(jd5Var3, o98Var2.a, 0, bx9Var3, null, 1.0f, 0, 2, 1.0f, 14336);
+                                kd5VarC3 = jd5Var3.c();
+                                nw1.c = kd5VarC3;
+                            }
+                            xb5.a(kd5VarC3, null, null, ((nj1) vu4Var29.k(pj1.a)).f, vu4Var29, 48, 4);
+                        }
+                        break;
+                    default:
+                        bp1 bp1Var30 = (bp1) obj;
+                        int iIntValue30 = ((Integer) obj2).intValue();
+                        vu4 vu4Var30 = (vu4) bp1Var30;
+                        if (!vu4Var30.W(iIntValue30 & 1, (iIntValue30 & 3) != 2)) {
+                            vu4Var30.Z();
+                        } else {
+                            pha.b(xra.a.f("Convidar para colaborar"), null, 0L, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, vu4Var30, 0, 0, 262142);
+                        }
+                        break;
+                }
+                return axaVar;
+            }
+        });
+        int i32 = 24;
+        s0 = new fn1(-533630702, false, new sn1(i32));
+        t0 = new fn1(1415966358, false, new tn1(i32));
+        int i33 = 25;
+        u0 = new fn1(-948770089, false, new tn1(i33));
+        v0 = new fn1(-61474617, false, new sn1(i33));
+        w0 = new fn1(-1279007580, false, new sn1(i2));
+        x0 = new fn1(-526518962, false, new tn1(i2));
+        y0 = new fn1(1069312008, false, new sn1(i4));
+        B0 = new fn1(-1395826322, false, new zn1(i19));
+        E0 = new fn1(1011905832, false, new yn1(i2));
+        F0 = new fn1(-134634681, false, new yn1(i4));
+        G0 = new fn1(1525149080, false, new zn1(i20));
+        H0 = new fn1(301783612, false, new zn1(i12));
+        I0 = new fn1(-33931523, false, new zn1(i21));
+        K0 = new fn1(1678696291, false, new co1(i5));
+        L0 = new fn1(-1309591892, false, new co1(i16));
+        M0 = new fn1(-413711447, false, new co1(i6));
+    }
+
+    public static final kd5 A() {
+        kd5 kd5Var = V0;
+        if (kd5Var != null) {
+            return kd5Var;
+        }
+        jd5 jd5Var = new jd5("Filled.AspectRatio", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+        int i2 = b0b.a;
+        bx9 bx9Var = new bx9(hi1.b);
+        o98 o98Var = new o98();
+        o98Var.j(19.0f, 12.0f);
+        o98Var.g(-2.0f);
+        o98Var.p(3.0f);
+        o98Var.g(-3.0f);
+        bu.s(o98Var, 2.0f, 5.0f, -5.0f);
+        o98Var.j(7.0f, 9.0f);
+        o98Var.g(3.0f);
+        o98Var.h(10.0f, 7.0f);
+        u51.B(o98Var, 5.0f, 7.0f, 5.0f, 2.0f);
+        bu.B(o98Var, 7.0f, 9.0f, 21.0f, 3.0f);
+        o98Var.h(3.0f, 3.0f);
+        o98Var.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+        o98Var.p(14.0f);
+        o98Var.e(0.0f, 1.1f, 0.9f, 2.0f, 2.0f, 2.0f);
+        o98Var.g(18.0f);
+        o98Var.e(1.1f, 0.0f, 2.0f, -0.9f, 2.0f, -2.0f);
+        o98Var.h(23.0f, 5.0f);
+        o98Var.e(0.0f, -1.1f, -0.9f, -2.0f, -2.0f, -2.0f);
+        wr9.B(o98Var, 21.0f, 19.01f, 3.0f, 19.01f);
+        u51.D(o98Var, 3.0f, 4.99f, 18.0f, 14.02f);
+        jd5.b(jd5Var, o98Var.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+        kd5 kd5VarC = jd5Var.c();
+        V0 = kd5VarC;
+        return kd5VarC;
+    }
+
+    public static final kd5 B() {
+        kd5 kd5Var = W0;
+        if (kd5Var != null) {
+            return kd5Var;
+        }
+        jd5 jd5Var = new jd5("Filled.BorderStyle", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+        int i2 = b0b.a;
+        bx9 bx9Var = new bx9(hi1.b);
+        o98 o98Var = new o98();
+        o98Var.j(15.0f, 21.0f);
+        o98Var.g(2.0f);
+        o98Var.p(-2.0f);
+        o98Var.g(-2.0f);
+        o98Var.p(2.0f);
+        o98Var.c();
+        o98Var.j(19.0f, 21.0f);
+        o98Var.g(2.0f);
+        bu.s(o98Var, -2.0f, -2.0f, 2.0f);
+        p46.z(o98Var, 7.0f, 21.0f, 2.0f, -2.0f);
+        bu.A(o98Var, 7.0f, 19.0f, 2.0f);
+        p46.z(o98Var, 11.0f, 21.0f, 2.0f, -2.0f);
+        o98Var.g(-2.0f);
+        o98Var.p(2.0f);
+        o98Var.c();
+        o98Var.j(19.0f, 17.0f);
+        o98Var.g(2.0f);
+        o98Var.p(-2.0f);
+        o98Var.g(-2.0f);
+        o98Var.p(2.0f);
+        o98Var.c();
+        p46.z(o98Var, 19.0f, 13.0f, 2.0f, -2.0f);
+        o98Var.g(-2.0f);
+        o98Var.p(2.0f);
+        o98Var.c();
+        o98Var.j(3.0f, 3.0f);
+        o98Var.p(18.0f);
+        o98Var.g(2.0f);
+        o98Var.h(5.0f, 5.0f);
+        o98Var.g(16.0f);
+        u51.w(o98Var, 21.0f, 3.0f, 3.0f, 3.0f);
+        o98Var.j(19.0f, 9.0f);
+        vl7.z(o98Var, 2.0f, 21.0f, 7.0f, -2.0f);
+        o98Var.p(2.0f);
+        o98Var.c();
+        jd5.b(jd5Var, o98Var.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+        kd5 kd5VarC = jd5Var.c();
+        W0 = kd5VarC;
+        return kd5VarC;
+    }
+
+    public static final kd5 C() {
+        kd5 kd5Var = X0;
+        if (kd5Var != null) {
+            return kd5Var;
+        }
+        jd5 jd5Var = new jd5("Filled.ChevronRight", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+        int i2 = b0b.a;
+        bx9 bx9Var = new bx9(hi1.b);
+        ArrayList arrayList = new ArrayList(32);
+        arrayList.add(new v98(10.0f, 6.0f));
+        arrayList.add(new u98(8.59f, 7.41f));
+        arrayList.add(new u98(13.17f, 12.0f));
+        arrayList.add(new ca8(-4.58f, 4.59f));
+        arrayList.add(new u98(10.0f, 18.0f));
+        arrayList.add(new ca8(6.0f, -6.0f));
+        arrayList.add(r98.c);
+        jd5.b(jd5Var, arrayList, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+        kd5 kd5VarC = jd5Var.c();
+        X0 = kd5VarC;
+        return kd5VarC;
+    }
+
+    public static final boolean D(KeyEvent keyEvent) {
+        long jY = nx1.Y(keyEvent);
+        int i2 = qw5.P;
+        return qw5.a(jY, qw5.h) || qw5.a(jY, qw5.s) || qw5.a(jY, qw5.F) || qw5.a(jY, qw5.r);
+    }
+
+    public static final vz6 E(vz6 vz6Var, hw5 hw5Var, c46 c46Var, gm7 gm7Var, boolean z2) {
+        return vz6Var.d(new g46(hw5Var, c46Var, gm7Var, z2));
+    }
+
+    public static final int[] F(List list) {
+        int size = list.size();
+        int[] iArr = new int[size];
+        for (int i2 = 0; i2 < size; i2++) {
+            iArr[i2] = d19.n0(((hi1) list.get(i2)).a);
+        }
+        return iArr;
+    }
+
+    public static final float[] G(List list, List list2) {
+        if (list != null) {
+            return ai1.q1(list);
+        }
+        return null;
+    }
+
+    public static final vz6 H(vz6 vz6Var, ss4 ss4Var) {
+        return vz6Var.d(new vw9(ss4Var));
+    }
+
+    public static final Object I(Object obj) {
+        return obj instanceof hm1 ? tq8.k(((hm1) obj).a) : obj;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public static final void J(LinkedHashMap linkedHashMap, ns5 ns5Var) {
+        Object obj;
+        if (ns5Var instanceof kt5) {
+            Iterator it = ((kt5) ns5Var).f.values().iterator();
+            while (it.hasNext()) {
+                J(linkedHashMap, (ns5) it.next());
+            }
+            return;
+        }
+        if (ns5Var instanceof xr5) {
+            Iterator it2 = ((Iterable) ns5Var).iterator();
+            while (it2.hasNext()) {
+                J(linkedHashMap, (ns5) it2.next());
+            }
+            return;
+        }
+        if (!(ns5Var instanceof pt5)) {
+            qj2.e();
+            return;
+        }
+        pt5 pt5Var = (pt5) ns5Var;
+        if (pt5Var.d()) {
+            String strA = pt5Var.a();
+            strA.getClass();
+            h90 h90Var = null;
+            h90Var = null;
+            h90Var = null;
+            h90Var = null;
+            h90Var = null;
+            h90Var = null;
+            if (strA.length() >= 2 && strA.length() <= 4096 && !x0a.z0(strA, '\n')) {
+                String str = e1a.r0(strA, "arquivo:", false) ? "arquivo:" : JsonProperty.USE_DEFAULT_NAME;
+                String strSubstring = strA.substring(str.length());
+                if (e1a.r0(strSubstring, "file:/", false) || e1a.r0(strSubstring, "content://", false) || (e1a.r0(strSubstring, "/", false) && !e1a.r0(strSubstring, "//", false) && strSubstring.length() > 1)) {
+                    h90Var = new h90(strA, str, strSubstring);
+                }
+            }
+            if (h90Var != null) {
+                String str2 = h90Var.a;
+                Object obj2 = linkedHashMap.get(str2);
+                if (obj2 == null) {
+                    linkedHashMap.put(str2, h90Var);
+                    obj = h90Var;
+                } else {
+                    obj = obj2;
+                }
+            }
+        }
+    }
+
+    public static void K(RuntimeException runtimeException, String str) {
+        StackTraceElement[] stackTrace = runtimeException.getStackTrace();
+        int length = stackTrace.length;
+        int i2 = -1;
+        for (int i3 = 0; i3 < length; i3++) {
+            if (str.equals(stackTrace[i3].getClassName())) {
+                i2 = i3;
+            }
+        }
+        runtimeException.setStackTrace((StackTraceElement[]) Arrays.copyOfRange(stackTrace, i2 + 1, length));
+    }
+
+    public static final void L(eb ebVar, bo9 bo9Var) {
+        Object objG = bo9Var.k().f.g(go9.g);
+        if (objG == null) {
+            objG = null;
+        }
+        if (objG != null) {
+            y39.l();
+            return;
+        }
+        bo9 bo9VarL = bo9Var.l();
+        if (bo9VarL == null) {
+            return;
+        }
+        Object objG2 = bo9VarL.k().f.g(go9.e);
+        if (objG2 == null) {
+            objG2 = null;
+        }
+        if (objG2 != null) {
+            Object objG3 = bo9VarL.k().f.g(go9.f);
+            yh1 yh1Var = (yh1) (objG3 != null ? objG3 : null);
+            if (yh1Var == null || (yh1Var.a >= 0 && yh1Var.b >= 0)) {
+                if (bo9Var.k().f.c(go9.K)) {
+                    ArrayList arrayList = new ArrayList();
+                    List listI = bo9VarL.i((4 & 1) != 0 ? !bo9VarL.b : false, (4 & 2) == 0);
+                    int size = listI.size();
+                    int i2 = 0;
+                    for (int i3 = 0; i3 < size; i3++) {
+                        bo9 bo9Var2 = (bo9) listI.get(i3);
+                        if (bo9Var2.k().f.c(go9.K)) {
+                            arrayList.add(bo9Var2);
+                            if (bo9Var2.c.w() < bo9Var.c.w()) {
+                                i2++;
+                            }
+                        }
+                    }
+                    if (arrayList.isEmpty()) {
+                        return;
+                    }
+                    boolean zM = m(arrayList);
+                    int i4 = zM ? 0 : i2;
+                    int i5 = zM ? i2 : 0;
+                    Object objG4 = bo9Var.k().f.g(go9.K);
+                    if (objG4 == null) {
+                        objG4 = Boolean.FALSE;
+                    }
+                    ebVar.a.setCollectionItemInfo(AccessibilityNodeInfo.CollectionItemInfo.obtain(i4, 1, i5, 1, false, ((Boolean) objG4).booleanValue()));
+                }
+            }
+        }
+    }
+
+    public static void M(String str) {
+        im1 im1Var = new im1(mm7.r("lateinit property ", str, " has not been initialized"));
+        K(im1Var, rl5.class.getName());
+        throw im1Var;
+    }
+
+    public static final BlendMode N(int i2) {
+        if (i2 == 0) {
+            return BlendMode.CLEAR;
+        }
+        if (i2 == 1) {
+            return BlendMode.SRC;
+        }
+        if (i2 == 2) {
+            return BlendMode.DST;
+        }
+        if (i2 == 3) {
+            return BlendMode.SRC_OVER;
+        }
+        if (i2 == 4) {
+            return BlendMode.DST_OVER;
+        }
+        if (i2 == 5) {
+            return BlendMode.SRC_IN;
+        }
+        if (i2 == 6) {
+            return BlendMode.DST_IN;
+        }
+        if (i2 == 7) {
+            return BlendMode.SRC_OUT;
+        }
+        if (i2 == 8) {
+            return BlendMode.DST_OUT;
+        }
+        if (i2 == 9) {
+            return BlendMode.SRC_ATOP;
+        }
+        if (i2 == 10) {
+            return BlendMode.DST_ATOP;
+        }
+        if (i2 == 11) {
+            return BlendMode.XOR;
+        }
+        if (i2 == 12) {
+            return BlendMode.PLUS;
+        }
+        if (i2 == 13) {
+            return BlendMode.MODULATE;
+        }
+        if (i2 == 14) {
+            return BlendMode.SCREEN;
+        }
+        if (i2 == 15) {
+            return BlendMode.OVERLAY;
+        }
+        if (i2 == 16) {
+            return BlendMode.DARKEN;
+        }
+        if (i2 == 17) {
+            return BlendMode.LIGHTEN;
+        }
+        if (i2 == 18) {
+            return BlendMode.COLOR_DODGE;
+        }
+        if (i2 == 19) {
+            return BlendMode.COLOR_BURN;
+        }
+        if (i2 == 20) {
+            return BlendMode.HARD_LIGHT;
+        }
+        if (i2 == 21) {
+            return BlendMode.SOFT_LIGHT;
+        }
+        if (i2 == 22) {
+            return BlendMode.DIFFERENCE;
+        }
+        if (i2 == 23) {
+            return BlendMode.EXCLUSION;
+        }
+        if (i2 == 24) {
+            return BlendMode.MULTIPLY;
+        }
+        if (i2 == 25) {
+            return BlendMode.HUE;
+        }
+        if (i2 == 26) {
+            return BlendMode.SATURATION;
+        }
+        if (i2 == 27) {
+            return BlendMode.COLOR;
+        }
+        return i2 == 28 ? BlendMode.LUMINOSITY : BlendMode.SRC_OVER;
+    }
+
+    public static final long[] O(List list) {
+        int size = list.size();
+        long[] jArr = new long[size];
+        for (int i2 = 0; i2 < size; i2++) {
+            jArr[i2] = ds6.F(((hi1) list.get(i2)).a);
+        }
+        return jArr;
+    }
+
+    public static final PorterDuff.Mode P(int i2) {
+        if (i2 == 0) {
+            return PorterDuff.Mode.CLEAR;
+        }
+        if (i2 == 1) {
+            return PorterDuff.Mode.SRC;
+        }
+        if (i2 == 2) {
+            return PorterDuff.Mode.DST;
+        }
+        if (i2 == 3) {
+            return PorterDuff.Mode.SRC_OVER;
+        }
+        if (i2 == 4) {
+            return PorterDuff.Mode.DST_OVER;
+        }
+        if (i2 == 5) {
+            return PorterDuff.Mode.SRC_IN;
+        }
+        if (i2 == 6) {
+            return PorterDuff.Mode.DST_IN;
+        }
+        if (i2 == 7) {
+            return PorterDuff.Mode.SRC_OUT;
+        }
+        if (i2 == 8) {
+            return PorterDuff.Mode.DST_OUT;
+        }
+        if (i2 == 9) {
+            return PorterDuff.Mode.SRC_ATOP;
+        }
+        if (i2 == 10) {
+            return PorterDuff.Mode.DST_ATOP;
+        }
+        if (i2 == 11) {
+            return PorterDuff.Mode.XOR;
+        }
+        if (i2 == 12) {
+            return PorterDuff.Mode.ADD;
+        }
+        if (i2 == 14) {
+            return PorterDuff.Mode.SCREEN;
+        }
+        if (i2 == 15) {
+            return PorterDuff.Mode.OVERLAY;
+        }
+        if (i2 == 16) {
+            return PorterDuff.Mode.DARKEN;
+        }
+        if (i2 == 17) {
+            return PorterDuff.Mode.LIGHTEN;
+        }
+        return i2 == 13 ? PorterDuff.Mode.MULTIPLY : PorterDuff.Mode.SRC_OVER;
+    }
+
+    public static final String Q(byte b2) {
+        if (b2 == 1) {
+            return "quotation mark '\"'";
+        }
+        if (b2 == 2) {
+            return "string escape sequence '\\'";
+        }
+        if (b2 == 4) {
+            return "comma ','";
+        }
+        if (b2 == 5) {
+            return "colon ':'";
+        }
+        if (b2 == 6) {
+            return "start of the object '{'";
+        }
+        if (b2 == 7) {
+            return "end of the object '}'";
+        }
+        if (b2 == 8) {
+            return "start of the array '['";
+        }
+        if (b2 == 9) {
+            return "end of the array ']'";
+        }
+        if (b2 == 10) {
+            return "end of the input";
+        }
+        return b2 == 127 ? "invalid token" : "valid token";
+    }
+
+    public static final void R(List list, List list2) {
+        if (list2 == null) {
+            if (list.size() >= 2) {
+                return;
+            }
+            o8.n("colors must have length of at least 2 if colorStops is omitted.");
+        } else {
+            if (list.size() == list2.size()) {
+                return;
+            }
+            o8.n("colors and colorStops arguments must have equal length.");
+        }
+    }
+
+    public static final void a(int i2, bp1 bp1Var, dex13 dex13Var, Layer layer) {
+        int i3;
+        dex13Var.getClass();
+        vu4 vu4Var = (vu4) bp1Var;
+        vu4Var.h0(1380507953);
+        int i4 = 2;
+        if ((i2 & 6) == 0) {
+            i3 = ((i2 & 8) == 0 ? vu4Var.g(dex13Var) : vu4Var.i(dex13Var) ? 4 : 2) | i2;
+        } else {
+            i3 = i2;
+        }
+        if ((i2 & 48) == 0) {
+            i3 |= (i2 & 64) == 0 ? vu4Var.g(layer) : vu4Var.i(layer) ? 32 : 16;
+        }
+        int i5 = 0;
+        int i6 = 1;
+        if (vu4Var.W(i3 & 1, (i3 & 19) != 18)) {
+            dex13Var.La();
+            xra xraVar = xra.a;
+            iy1.x(xraVar.f("Opacidade"), null, false, null, ds6.y(-505186301, new qu0(layer, dex13Var, i5), vu4Var), vu4Var, 24576, 14);
+            iy1.x(xraVar.f("Modo de mesclagem"), null, false, null, ds6.y(-1748633286, new qu0(layer, dex13Var, i6), vu4Var), vu4Var, 24576, 14);
+            iy1.x(xraVar.f("Camada-mãe"), null, false, null, ds6.y(-2021069573, new qu0(dex13Var, layer, i4), vu4Var), vu4Var, 24960, 10);
+        } else {
+            vu4Var.Z();
+        }
+        g29 g29VarV = vu4Var.v();
+        if (g29VarV != null) {
+            g29VarV.d = new tg0(dex13Var, layer, i2, 3);
+        }
+    }
+
+    public static yx9 b(byte[] bArr) {
+        int length = bArr.length;
+        bArr.getClass();
+        nz0 nz0Var = new nz0();
+        nz0Var.h(length, bArr);
+        return new yx9(nz0Var);
+    }
+
+    public static wz0 c(int i2, int i3, pz0 pz0Var) {
+        if ((i3 & 1) != 0) {
+            i2 = 0;
+        }
+        int i4 = i3 & 2;
+        pz0 pz0Var2 = pz0.f;
+        if (i4 != 0) {
+            pz0Var = pz0Var2;
+        }
+        if (i2 == -2) {
+            if (pz0Var != pz0Var2) {
+                return new ys1(1, pz0Var);
+            }
+            ra1.c.getClass();
+            return new wz0(qa1.b);
+        }
+        if (i2 == -1) {
+            if (pz0Var == pz0Var2) {
+                return new ys1(1, pz0.i);
+            }
+            o8.n("CONFLATED capacity cannot be used with non-default onBufferOverflow");
+            return null;
+        }
+        if (i2 == 0) {
+            return pz0Var == pz0Var2 ? new wz0(0) : new ys1(1, pz0Var);
+        }
+        if (i2 != Integer.MAX_VALUE) {
+            return pz0Var == pz0Var2 ? new wz0(i2) : new ys1(i2, pz0Var);
+        }
+        return new wz0(Integer.MAX_VALUE);
+    }
+
+    /* JADX WARN: Code duplicated, block: B:39:0x0086  */
+    public static final void d(int i2, bp1 bp1Var, dex13 dex13Var, Layer layer) {
+        int i3;
+        String strF;
+        vu4 vu4Var = (vu4) bp1Var;
+        vu4Var.h0(-1186448429);
+        if ((i2 & 6) == 0) {
+            i3 = i2 | ((i2 & 8) == 0 ? vu4Var.g(dex13Var) : vu4Var.i(dex13Var) ? 4 : 2);
+        } else {
+            i3 = i2;
+        }
+        if ((i2 & 48) == 0) {
+            i3 |= (i2 & 64) == 0 ? vu4Var.g(layer) : vu4Var.i(layer) ? 32 : 16;
+        }
+        if (vu4Var.W(i3 & 1, (i3 & 19) != 18)) {
+            Object objR = vu4Var.R();
+            n90 n90Var = zo1.a;
+            if (objR == n90Var) {
+                objR = cm8.N(Boolean.FALSE);
+                vu4Var.p0(objR);
+            }
+            y67 y67Var = (y67) objR;
+            Project project = dex13Var.k.getProject();
+            List<Layer> listCandidatasAMae = project.candidatasAMae(layer);
+            String parentId = layer.getParentId();
+            if (parentId == null) {
+                strF = xra.a.f("Nenhuma");
+            } else {
+                Layer layerLayerById = project.layerById(parentId);
+                strF = layerLayerById != null ? layerLayerById.getName() : null;
+                if (strF == null) {
+                    strF = xra.a.f("Nenhuma");
+                }
+            }
+            sz6 sz6Var = sz6.a;
+            vz6 vz6VarG = hu9.g(sz6Var, 1.0f);
+            xs6 xs6VarD = fy0.d(se.k, false);
+            int iHashCode = Long.hashCode(vu4Var.T);
+            de8 de8VarM = vu4Var.m();
+            vz6 vz6VarH = g9b.H(vu4Var, vz6VarG);
+            to1.d.getClass();
+            vu4Var.j0();
+            if (vu4Var.S) {
+                vu4Var.l(x06.Z);
+            } else {
+                vu4Var.s0();
+            }
+            dm8.Z(vu4Var, se.R, xs6VarD);
+            dm8.Z(vu4Var, se.Q, de8VarM);
+            dm8.Z(vu4Var, se.S, Integer.valueOf(iHashCode));
+            dm8.Y(vu4Var);
+            dm8.Z(vu4Var, se.P, vz6VarH);
+            kia kiaVar = ((iva) vu4Var.k(kva.a)).l;
+            zz9 zz9Var = pj1.a;
+            long j2 = ((nj1) vu4Var.k(zz9Var)).q;
+            vz6 vz6VarU = vhb.u(hu9.g(sz6Var, 1.0f), ((nj1) vu4Var.k(zz9Var)).r, xd9.b(7.0f));
+            Object objR2 = vu4Var.R();
+            if (objR2 == n90Var) {
+                objR2 = new vp0(10, y67Var);
+                vu4Var.p0(objR2);
+            }
+            pha.b(strF, vd2.X(r(vz6VarU, false, null, (hs4) objR2, 15), 10.0f, 8.0f), j2, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, kiaVar, vu4Var, 0, 0, 131064);
+            vu4Var = vu4Var;
+            boolean zBooleanValue = ((Boolean) y67Var.getValue()).booleanValue();
+            Object objR3 = vu4Var.R();
+            if (objR3 == n90Var) {
+                objR3 = new vp0(11, y67Var);
+                vu4Var.p0(objR3);
+            }
+            vu.a(zBooleanValue, (hs4) objR3, null, 0L, null, null, null, 0L, 0.0f, ds6.y(249700798, new n36(dex13Var, layer, (ArrayList) listCandidatasAMae, y67Var, 7), vu4Var), vu4Var, 48, 2044);
+            vu4Var.r(true);
+        } else {
+            vu4Var.Z();
+        }
+        g29 g29VarV = vu4Var.v();
+        if (g29VarV != null) {
+            g29VarV.d = new tg0(dex13Var, layer, i2, 4);
+        }
+    }
+
+    public static final void e(com.novaeditor.model.BlendMode blendMode, ss4 ss4Var, List list, bp1 bp1Var, int i2) {
+        y67 y67Var;
+        blendMode.getClass();
+        ss4Var.getClass();
+        vu4 vu4Var = (vu4) bp1Var;
+        vu4Var.h0(-1587630976);
+        int i3 = i2 | (vu4Var.e(blendMode.ordinal()) ? 4 : 2) | (vu4Var.i(ss4Var) ? 32 : 16) | (vu4Var.g(list) ? 256 : 128);
+        if (vu4Var.W(i3 & 1, (i3 & Token.DOTDOT) != 146)) {
+            vu4Var.b0();
+            if ((i2 & 1) != 0 && !vu4Var.C()) {
+                vu4Var.Z();
+            }
+            vu4Var.s();
+            Object objR = vu4Var.R();
+            n90 n90Var = zo1.a;
+            if (objR == n90Var) {
+                objR = cm8.N(Boolean.FALSE);
+                vu4Var.p0(objR);
+            }
+            y67 y67Var2 = (y67) objR;
+            sz6 sz6Var = sz6.a;
+            vz6 vz6VarG = hu9.g(sz6Var, 1.0f);
+            xs6 xs6VarD = fy0.d(se.k, false);
+            int iHashCode = Long.hashCode(vu4Var.T);
+            de8 de8VarM = vu4Var.m();
+            vz6 vz6VarH = g9b.H(vu4Var, vz6VarG);
+            to1.d.getClass();
+            vu4Var.j0();
+            boolean z2 = vu4Var.S;
+            qs5 qs5Var = x06.Z;
+            if (z2) {
+                vu4Var.l(qs5Var);
+            } else {
+                vu4Var.s0();
+            }
+            eo1 eo1Var = se.R;
+            dm8.Z(vu4Var, eo1Var, xs6VarD);
+            eo1 eo1Var2 = se.Q;
+            dm8.Z(vu4Var, eo1Var2, de8VarM);
+            Integer numValueOf = Integer.valueOf(iHashCode);
+            eo1 eo1Var3 = se.S;
+            dm8.Z(vu4Var, eo1Var3, numValueOf);
+            dm8.Y(vu4Var);
+            eo1 eo1Var4 = se.P;
+            dm8.Z(vu4Var, eo1Var4, vz6VarH);
+            vz6 vz6VarC = sua.C(hu9.g(sz6Var, 1.0f), xd9.b(11.0f));
+            zz9 zz9Var = pj1.a;
+            vz6 vz6VarU = vhb.u(vz6VarC, hi1.c(((nj1) vu4Var.k(zz9Var)).r, 0.5f), nj5.O);
+            Object objR2 = vu4Var.R();
+            if (objR2 == n90Var) {
+                objR2 = new vp0(8, y67Var2);
+                vu4Var.p0(objR2);
+            }
+            vz6 vz6VarX = vd2.X(r(vz6VarU, false, null, (hs4) objR2, 15), 13.0f, 11.0f);
+            ee9 ee9VarA = de9.a(r90.a, se.u, vu4Var, 48);
+            int iHashCode2 = Long.hashCode(vu4Var.T);
+            de8 de8VarM2 = vu4Var.m();
+            vz6 vz6VarH2 = g9b.H(vu4Var, vz6VarX);
+            vu4Var.j0();
+            if (vu4Var.S) {
+                vu4Var.l(qs5Var);
+            } else {
+                vu4Var.s0();
+            }
+            dm8.Z(vu4Var, eo1Var, ee9VarA);
+            dm8.Z(vu4Var, eo1Var2, de8VarM2);
+            u51.s(iHashCode2, vu4Var, eo1Var3, vu4Var);
+            dm8.Z(vu4Var, eo1Var4, vz6VarH2);
+            String strF = xra.a.f("Mesclar");
+            zz9 zz9Var2 = kva.a;
+            pha.b(strF, new m16(1.0f, true), ((nj1) vu4Var.k(zz9Var)).s, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, ((iva) vu4Var.k(zz9Var2)).n, vu4Var, 0, 0, 131064);
+            pha.b(blendMode.getLabel(), null, ((nj1) vu4Var.k(zz9Var)).q, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, ((iva) vu4Var.k(zz9Var2)).n, vu4Var, 0, 0, 131066);
+            vu4Var = vu4Var;
+            vu4Var.r(true);
+            boolean zBooleanValue = ((Boolean) y67Var2.getValue()).booleanValue();
+            Object objR3 = vu4Var.R();
+            if (objR3 == n90Var) {
+                y67Var = y67Var2;
+                objR3 = new vp0(9, y67Var);
+                vu4Var.p0(objR3);
+            } else {
+                y67Var = y67Var2;
+            }
+            vu.a(zBooleanValue, (hs4) objR3, null, 0L, null, null, null, 0L, 0.0f, ds6.y(1182619701, new n36(list, ss4Var, blendMode, y67Var, 6), vu4Var), vu4Var, 48, 2044);
+            vu4Var.r(true);
+        } else {
+            vu4Var.Z();
+        }
+        g29 g29VarV = vu4Var.v();
+        if (g29VarV != null) {
+            g29VarV.d = new j0(blendMode, ss4Var, list, i2, 11);
+        }
+    }
+
+    /* JADX WARN: Code duplicated, block: B:7:0x0013  */
+    public static final Object f(hs4 hs4Var, ws4 ws4Var, wy1 wy1Var) {
+        rq rqVar;
+        if (wy1Var instanceof rq) {
+            rqVar = (rq) wy1Var;
+            int i2 = rqVar.i;
+            if ((i2 & Integer.MIN_VALUE) != 0) {
+                rqVar.i = i2 - Integer.MIN_VALUE;
+            } else {
+                rqVar = new rq(wy1Var);
+            }
+        } else {
+            rqVar = new rq(wy1Var);
+        }
+        Object obj = rqVar.f;
+        int i3 = rqVar.i;
+        vy1 vy1Var = null;
+        try {
+            if (i3 == 0) {
+                tq8.B(obj);
+                y4 y4Var = new y4(hs4Var, ws4Var, vy1Var, 5);
+                rqVar.i = 1;
+                Object objR = iy1.R(y4Var, rqVar);
+                h82 h82Var = h82.f;
+                if (objR == h82Var) {
+                    return h82Var;
+                }
+            } else {
+                if (i3 != 1) {
+                    o8.p("call to 'resume' before 'invoke' with coroutine");
+                    return null;
+                }
+                tq8.B(obj);
+            }
+        } catch (oq unused) {
+        }
+        return axa.a;
+    }
+
+    public static boolean g(float f2, Float f3) {
+        return f3 != null && f2 == f3.floatValue();
+    }
+
+    public static boolean h(Double d2, double d3) {
+        return d2 != null && d2.doubleValue() == d3;
+    }
+
+    public static boolean i(Float f2, float f3) {
+        return f2 != null && f2.floatValue() == f3;
+    }
+
+    public static boolean j(Float f2, Float f3) {
+        if (f2 == null) {
+            return f3 == null;
+        }
+        return f3 != null && f2.floatValue() == f3.floatValue();
+    }
+
+    public static boolean k(Object obj, Object obj2) {
+        if (obj == null) {
+            return obj2 == null;
+        }
+        return obj.equals(obj2);
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public static final Object l(List list, i3a i3aVar) {
+        if (list.isEmpty()) {
+            return lu3.f;
+        }
+        bh2[] bh2VarArr = (bh2[]) list.toArray(new bh2[0]);
+        sm0 sm0Var = new sm0(bh2VarArr);
+        n71 n71Var = new n71(1, hv1.S(i3aVar));
+        n71Var.q();
+        int length = bh2VarArr.length;
+        qm0[] qm0VarArr = new qm0[length];
+        for (int i2 = 0; i2 < length; i2++) {
+            ng4 ng4Var = bh2VarArr[i2];
+            ng4Var.start();
+            qm0 qm0Var = new qm0(sm0Var, n71Var);
+            qm0Var.m = iy1.g0(ng4Var, true, qm0Var);
+            qm0VarArr[i2] = qm0Var;
+        }
+        rm0 rm0Var = new rm0(qm0VarArr);
+        for (int i3 = 0; i3 < length; i3++) {
+            qm0 qm0Var2 = qm0VarArr[i3];
+            qm0Var2.getClass();
+            qm0.o.set(qm0Var2, rm0Var);
+        }
+        if (n71.n.get(n71Var) instanceof vc7) {
+            n71Var.t(rm0Var);
+        } else {
+            rm0Var.a();
+        }
+        return n71Var.p();
+    }
+
+    public static final boolean m(ArrayList arrayList) {
+        List list;
+        long j2;
+        if (arrayList.size() >= 2) {
+            if (arrayList.size() <= 1) {
+                list = lu3.f;
+            } else {
+                ArrayList arrayList2 = new ArrayList();
+                Object obj = arrayList.get(0);
+                int size = arrayList.size() - 1;
+                int i2 = 0;
+                while (i2 < size) {
+                    i2++;
+                    Object obj2 = arrayList.get(i2);
+                    bo9 bo9Var = (bo9) obj2;
+                    bo9 bo9Var2 = (bo9) obj;
+                    arrayList2.add(new eh7((((long) Float.floatToRawIntBits(u51.d(Float.intBitsToFloat((int) (bo9Var2.g().d() >> 32)), (int) (bo9Var.g().d() >> 32)))) << 32) | (((long) Float.floatToRawIntBits(u51.d(Float.intBitsToFloat((int) (bo9Var2.g().d() & 4294967295L)), (int) (bo9Var.g().d() & 4294967295L)))) & 4294967295L)));
+                    obj = obj2;
+                }
+                list = arrayList2;
+            }
+            if (list.size() == 1) {
+                j2 = ((eh7) ai1.A0(list)).a;
+            } else {
+                if (list.isEmpty()) {
+                    tj6.c("Empty collection can't be reduced.");
+                }
+                Object objA0 = ai1.A0(list);
+                int size2 = list.size() - 1;
+                if (1 <= size2) {
+                    int i3 = 1;
+                    while (true) {
+                        objA0 = new eh7(eh7.h(((eh7) objA0).a, ((eh7) list.get(i3)).a));
+                        if (i3 == size2) {
+                            break;
+                        }
+                        i3++;
+                    }
+                }
+                j2 = ((eh7) objA0).a;
+            }
+            if (Float.intBitsToFloat((int) (4294967295L & j2)) >= Float.intBitsToFloat((int) (j2 >> 32))) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    public static final void n(e9b e9bVar, String str) {
+        fab fabVarB;
+        WorkDatabase workDatabase = e9bVar.c;
+        workDatabase.getClass();
+        q9b q9bVarT = workDatabase.t();
+        aj2 aj2VarF = workDatabase.f();
+        ArrayList arrayListR = bi1.R(str);
+        while (!arrayListR.isEmpty()) {
+            String str2 = (String) fi1.l0(arrayListR);
+            int iJ = q9bVarT.j(str2);
+            if (iJ != 3 && iJ != 4) {
+                WorkDatabase_Impl workDatabase_Impl = (WorkDatabase_Impl) q9bVarT.a;
+                workDatabase_Impl.b();
+                l4a l4aVar = (l4a) q9bVarT.e;
+                ds4 ds4VarA = l4aVar.a();
+                ds4VarA.n(1, str2);
+                try {
+                    workDatabase_Impl.c();
+                    try {
+                        ds4VarA.a();
+                        workDatabase_Impl.o();
+                        workDatabase_Impl.k();
+                        l4aVar.c(ds4VarA);
+                    } catch (Throwable th) {
+                        workDatabase_Impl.k();
+                        throw th;
+                    }
+                } catch (Throwable th2) {
+                    l4aVar.c(ds4VarA);
+                    throw th2;
+                }
+            }
+            arrayListR.addAll(aj2VarF.r(str2));
+        }
+        xs8 xs8Var = e9bVar.f;
+        xs8Var.getClass();
+        synchronized (xs8Var.k) {
+            r21.g().getClass();
+            xs8Var.i.add(str);
+            fabVarB = xs8Var.b(str);
+        }
+        xs8.d(fabVarB, 1);
+        Iterator it = e9bVar.e.iterator();
+        while (it.hasNext()) {
+            ((ki9) it.next()).d(str);
+        }
+    }
+
+    public static final byte o(char c2) {
+        if (c2 < '~') {
+            return ib1.b[c2];
+        }
+        return (byte) 0;
+    }
+
+    public static final vz6 p(vz6 vz6Var, z57 z57Var, hg5 hg5Var, boolean z2, qc9 qc9Var, hs4 hs4Var) {
+        vz6 vz6VarD;
+        if (hg5Var != null) {
+            vz6VarD = new vd1(z57Var, hg5Var, false, z2, null, qc9Var, hs4Var);
+        } else if (hg5Var == null) {
+            vz6VarD = new vd1(z57Var, null, false, z2, null, qc9Var, hs4Var);
+        } else {
+            sz6 sz6Var = sz6.a;
+            vz6VarD = z57Var != null ? eg5.a(sz6Var, z57Var, hg5Var).d(new vd1(z57Var, null, false, z2, null, qc9Var, hs4Var)) : g9b.x(sz6Var, new wd1(hg5Var, z2, qc9Var, hs4Var));
+        }
+        return vz6Var.d(vz6VarD);
+    }
+
+    public static /* synthetic */ vz6 q(vz6 vz6Var, z57 z57Var, hg5 hg5Var, boolean z2, qc9 qc9Var, hs4 hs4Var, int i2) {
+        if ((i2 & 4) != 0) {
+            z2 = true;
+        }
+        boolean z3 = z2;
+        if ((i2 & 16) != 0) {
+            qc9Var = null;
+        }
+        return p(vz6Var, z57Var, hg5Var, z3, qc9Var, hs4Var);
+    }
+
+    public static vz6 r(vz6 vz6Var, boolean z2, String str, hs4 hs4Var, int i2) {
+        if ((i2 & 1) != 0) {
+            z2 = true;
+        }
+        boolean z3 = z2;
+        if ((i2 & 2) != 0) {
+            str = null;
+        }
+        return vz6Var.d(new vd1(null, null, true, z3, str, null, hs4Var));
+    }
+
+    public static vz6 s(vz6 vz6Var, z57 z57Var, hg5 hg5Var, boolean z2, String str, String str2, hs4 hs4Var, hs4 hs4Var2, int i2) {
+        vz6 vz6VarD;
+        if ((i2 & 4) != 0) {
+            z2 = true;
+        }
+        boolean z3 = z2;
+        String str3 = (i2 & 8) != 0 ? null : str;
+        String str4 = (i2 & 32) != 0 ? null : str2;
+        hs4 hs4Var3 = (i2 & 64) != 0 ? null : hs4Var;
+        if (hg5Var != null) {
+            vz6VarD = new gl1(hs4Var2, hs4Var3, null, hg5Var, z57Var, str3, str4, false, z3);
+        } else if (hg5Var == null) {
+            vz6VarD = new gl1(hs4Var2, hs4Var3, null, null, z57Var, str3, str4, false, z3);
+        } else {
+            sz6 sz6Var = sz6.a;
+            vz6VarD = z57Var != null ? eg5.a(sz6Var, z57Var, hg5Var).d(new gl1(hs4Var2, hs4Var3, null, null, z57Var, str3, str4, false, z3)) : g9b.x(sz6Var, new xd1(hg5Var, z3, str3, hs4Var2, str4, hs4Var3));
+        }
+        return vz6Var.d(vz6VarD);
+    }
+
+    public static vz6 t(vz6 vz6Var, boolean z2, String str, String str2, hs4 hs4Var, hs4 hs4Var2, hs4 hs4Var3, int i2) {
+        if ((i2 & 1) != 0) {
+            z2 = true;
+        }
+        boolean z3 = z2;
+        return vz6Var.d(new gl1(hs4Var3, (i2 & 16) != 0 ? null : hs4Var, (i2 & 32) != 0 ? null : hs4Var2, null, null, (i2 & 2) != 0 ? null : str, (i2 & 8) != 0 ? null : str2, true, z3));
+    }
+
+    public static int u(int i2, int i3) {
+        if (i2 < i3) {
+            return -1;
+        }
+        return i2 == i3 ? 0 : 1;
+    }
+
+    public static int v(long j2, long j3) {
+        if (j2 < j3) {
+            return -1;
+        }
+        return j2 == j3 ? 0 : 1;
+    }
+
+    public static final vz6 w(vz6 vz6Var, q9b q9bVar, ws4 ws4Var) {
+        return vz6Var.d(new hr2(q9bVar, ws4Var));
+    }
+
+    public static final vz6 x(vz6 vz6Var, boolean z2, z57 z57Var) {
+        return vz6Var.d(z2 ? new fj4(z57Var) : sz6.a);
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public static final ns5 y(HashMap map, n26 n26Var, ns5 ns5Var) {
+        if (ns5Var instanceof kt5) {
+            Map map2 = (Map) ns5Var;
+            LinkedHashMap linkedHashMap = new LinkedHashMap(aq6.L(map2.size()));
+            for (Map.Entry entry : map2.entrySet()) {
+                linkedHashMap.put(entry.getKey(), y(map, n26Var, (ns5) entry.getValue()));
+            }
+            return new kt5(linkedHashMap);
+        }
+        if (ns5Var instanceof xr5) {
+            Iterable iterable = (Iterable) ns5Var;
+            ArrayList arrayList = new ArrayList(bi1.y(iterable, 10));
+            Iterator it = iterable.iterator();
+            while (it.hasNext()) {
+                arrayList.add(y(map, n26Var, (ns5) it.next()));
+            }
+            return new xr5(arrayList);
+        }
+        String strConcat = null;
+        if (!(ns5Var instanceof pt5)) {
+            qj2.e();
+            return null;
+        }
+        pt5 pt5Var = (pt5) ns5Var;
+        if (pt5Var.d() && e1a.r0(pt5Var.a(), "catalogo:", false)) {
+            String strA = pt5Var.a();
+            Object obj = map.get(strA);
+            if (obj == null) {
+                String str = (String) n26Var.invoke(pt5Var.a());
+                strConcat = str != null ? "arquivo:".concat(str) : null;
+                map.put(strA, strConcat);
+                obj = strConcat;
+            }
+            strConcat = (String) obj;
+        }
+        return strConcat != null ? os5.c(strConcat) : pt5Var;
+    }
+
+    public static final kd5 z() {
+        kd5 kd5Var = U0;
+        if (kd5Var != null) {
+            return kd5Var;
+        }
+        jd5 jd5Var = new jd5("Outlined.Add", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+        int i2 = b0b.a;
+        bx9 bx9Var = new bx9(hi1.b);
+        o98 o98Var = new o98();
+        o98Var.j(19.0f, 13.0f);
+        o98Var.g(-6.0f);
+        o98Var.p(6.0f);
+        o98Var.g(-2.0f);
+        o98Var.p(-6.0f);
+        o98Var.f(5.0f);
+        o98Var.p(-2.0f);
+        o98Var.g(6.0f);
+        o98Var.o(5.0f);
+        o98Var.g(2.0f);
+        o98Var.p(6.0f);
+        o98Var.g(6.0f);
+        o98Var.p(2.0f);
+        o98Var.c();
+        jd5.b(jd5Var, o98Var.a, 0, bx9Var, null, 1.0f, 0, 2, 1.0f, 14336);
+        kd5 kd5VarC = jd5Var.c();
+        U0 = kd5VarC;
+        return kd5VarC;
+    }
+}

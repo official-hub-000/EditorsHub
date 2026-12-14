@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  S_DistortBlur (Sapphire) — aproximação por melhor esforço.
+
+  AVISO HONESTO: não é um porte medido (sem o plugin nem o After Effects
+  nesta sessão). A ideia é um desfoque que segue um campo de distorção —
+  aqui, zoom e giro ao mesmo tempo, saindo de um centro (a mesma receita do
+  radial-blur.xml, só que com as duas componentes simultâneas em vez de
+  escolhidas por um seletor).
+-->
+<effect
+    id="nova.effect.sdistortblur"
+    name="S_DistortBlur"
+    name-en="S_DistortBlur"
+    desc="Desfoque que soma zoom e giro ao redor de um centro, como um redemoinho borrado. Aproximação, não um porte medido."
+    desc-en="Blur that combines zoom and spin around a centre — a blurred whirl. Best-effort approximation, not a measured port."
+    category="blur"
+    tags="s_distortblur,distort blur,redemoinho,giro,zoom,desfoque,sapphire,boris">
+
+    <params>
+        <texture id="inputImg" src="content" />
+
+        <point id="center" label="Centro" defaultX="0.5" defaultY="0.5" />
+
+        <slider id="zoomAmount" label="Zoom"
+                default="0.2" min="-1.0" max="1.0" step="0.01" snap="0.0" />
+
+        <slider id="swirlAmount" label="Giro"
+                default="0.2" min="-1.0" max="1.0" step="0.01" snap="0.0" />
+
+        <slider id="falloff" label="Poupar o centro"
+                default="0.0" min="0.0" max="1.0" step="0.01" group="Avançado" />
+    </params>
+
+    <shader><![CDATA[
+
+const int SAMPLES = 16;
+
+void main() {
+    vec2 toCenter = acScreenNorm - center;
+    float radiusNorm = length(toCenter * vec2(acAspect, 1.0));
+    float weight = mix(1.0, radiusNorm, falloff);
+
+    vec4 sum = vec4(0.0);
+    for (int i = 0; i < SAMPLES; i++) {
+        float t = float(i) / float(SAMPLES - 1);
+
+        // Zoom: encolhe (ou estica) a distância até o centro.
+        vec2 zoomed = center + toCenter * (1.0 - zoomAmount * weight * t);
+
+        // Giro: gira em torno do centro — aplicado DEPOIS do zoom, para as
+        // duas componentes se somarem em vez de se cancelarem.
+        float angle = swirlAmount * weight * t;
+        float c = cos(angle);
+        float s = sin(angle);
+        vec2 offset = zoomed - center;
+        vec2 swirled = center + mat2(c, -s, s, c) * offset;
+
+        sum += texture(inputImg, clamp(swirled, 0.0, 1.0));
+    }
+
+    fragColor = sum / float(SAMPLES);
+}
+
+    ]]></shader>
+</effect>

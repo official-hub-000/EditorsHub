@@ -1,0 +1,1172 @@
+.class public Lorg/mozilla/javascript/v8dtoa/FastDtoa;
+.super Ljava/lang/Object;
+.source "r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d"
+
+
+# static fields
+.field static final synthetic $assertionsDisabled:Z = false
+
+.field static final kFastDtoaMaximalLength:I = 0x11
+
+.field static final kTen4:I = 0x2710
+
+.field static final kTen5:I = 0x186a0
+
+.field static final kTen6:I = 0xf4240
+
+.field static final kTen7:I = 0x989680
+
+.field static final kTen8:I = 0x5f5e100
+
+.field static final kTen9:I = 0x3b9aca00
+
+.field static final maximal_target_exponent:I = -0x20
+
+.field static final minimal_target_exponent:I = -0x3c
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    return-void
+.end method
+
+.method public static biggestPowerTen(II)J
+    .locals 5
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    const/4 v1, 0x0
+
+    .line 3
+    packed-switch p1, :pswitch_data_0
+
+    .line 6
+    move v0, v1
+
+    .line 7
+    goto :goto_1
+
+    .line 8
+    :pswitch_0
+    const p1, 0x3b9aca00
+
+    .line 11
+    if-gt p1, p0, :cond_0
+
+    .line 13
+    const/16 v0, 0x9
+
+    .line 15
+    :goto_0
+    move v1, v0
+
+    .line 16
+    move v0, p1
+
+    .line 17
+    goto :goto_1
+
+    .line 18
+    :cond_0
+    :pswitch_1
+    const p1, 0x5f5e100
+
+    .line 21
+    if-gt p1, p0, :cond_1
+
+    .line 23
+    const/16 v0, 0x8
+
+    .line 25
+    goto :goto_0
+
+    .line 26
+    :cond_1
+    :pswitch_2
+    const p1, 0x989680
+
+    .line 29
+    if-gt p1, p0, :cond_2
+
+    .line 31
+    const/4 v0, 0x7
+
+    .line 32
+    goto :goto_0
+
+    .line 33
+    :cond_2
+    :pswitch_3
+    const p1, 0xf4240
+
+    .line 36
+    if-gt p1, p0, :cond_3
+
+    .line 38
+    const/4 v0, 0x6
+
+    .line 39
+    goto :goto_0
+
+    .line 40
+    :cond_3
+    :pswitch_4
+    const p1, 0x186a0
+
+    .line 43
+    if-gt p1, p0, :cond_4
+
+    .line 45
+    const/4 v0, 0x5
+
+    .line 46
+    goto :goto_0
+
+    .line 47
+    :cond_4
+    :pswitch_5
+    const/16 p1, 0x2710
+
+    .line 49
+    if-gt p1, p0, :cond_5
+
+    .line 51
+    const/4 v0, 0x4
+
+    .line 52
+    goto :goto_0
+
+    .line 53
+    :cond_5
+    :pswitch_6
+    const/16 p1, 0x3e8
+
+    .line 55
+    if-gt p1, p0, :cond_6
+
+    .line 57
+    const/4 v0, 0x3
+
+    .line 58
+    goto :goto_0
+
+    .line 59
+    :cond_6
+    :pswitch_7
+    const/16 p1, 0x64
+
+    .line 61
+    if-gt p1, p0, :cond_7
+
+    .line 63
+    const/4 v0, 0x2
+
+    .line 64
+    goto :goto_0
+
+    .line 65
+    :cond_7
+    :pswitch_8
+    const/16 p1, 0xa
+
+    .line 67
+    if-gt p1, p0, :cond_8
+
+    .line 69
+    goto :goto_0
+
+    .line 70
+    :cond_8
+    :pswitch_9
+    if-gt v0, p0, :cond_9
+
+    .line 72
+    goto :goto_1
+
+    .line 73
+    :cond_9
+    :pswitch_a
+    const/4 v0, -0x1
+
+    .line 74
+    move v4, v1
+
+    .line 75
+    move v1, v0
+
+    .line 76
+    move v0, v4
+
+    .line 77
+    :goto_1
+    int-to-long p0, v0
+
+    .line 78
+    const/16 v0, 0x20
+
+    .line 80
+    shl-long/2addr p0, v0
+
+    .line 81
+    const-wide v2, 0xffffffffL
+
+    .line 86
+    int-to-long v0, v1
+
+    .line 87
+    and-long/2addr v0, v2
+
+    .line 88
+    or-long/2addr p0, v0
+
+    .line 89
+    return-wide p0
+
+    nop
+
+    .line 91
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_a
+        :pswitch_9
+        :pswitch_9
+        :pswitch_9
+        :pswitch_8
+        :pswitch_8
+        :pswitch_8
+        :pswitch_7
+        :pswitch_7
+        :pswitch_7
+        :pswitch_6
+        :pswitch_6
+        :pswitch_6
+        :pswitch_6
+        :pswitch_5
+        :pswitch_5
+        :pswitch_5
+        :pswitch_4
+        :pswitch_4
+        :pswitch_4
+        :pswitch_3
+        :pswitch_3
+        :pswitch_3
+        :pswitch_3
+        :pswitch_2
+        :pswitch_2
+        :pswitch_2
+        :pswitch_1
+        :pswitch_1
+        :pswitch_1
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public static digitGen(Lorg/mozilla/javascript/v8dtoa/DiyFp;Lorg/mozilla/javascript/v8dtoa/DiyFp;Lorg/mozilla/javascript/v8dtoa/DiyFp;Lorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;I)Z
+    .locals 23
+
+    .line 1
+    move-object/from16 v0, p1
+
+    .line 3
+    move-object/from16 v1, p3
+
+    .line 5
+    new-instance v2, Lorg/mozilla/javascript/v8dtoa/DiyFp;
+
+    .line 7
+    invoke-virtual/range {p0 .. p0}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->f()J
+
+    .line 10
+    move-result-wide v3
+
+    .line 11
+    const-wide/16 v9, 0x1
+
+    .line 13
+    sub-long/2addr v3, v9
+
+    .line 14
+    invoke-virtual/range {p0 .. p0}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->e()I
+
+    .line 17
+    move-result v5
+
+    .line 18
+    invoke-direct {v2, v3, v4, v5}, Lorg/mozilla/javascript/v8dtoa/DiyFp;-><init>(JI)V
+
+    .line 21
+    new-instance v3, Lorg/mozilla/javascript/v8dtoa/DiyFp;
+
+    .line 23
+    invoke-virtual/range {p2 .. p2}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->f()J
+
+    .line 26
+    move-result-wide v4
+
+    .line 27
+    add-long/2addr v4, v9
+
+    .line 28
+    invoke-virtual/range {p2 .. p2}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->e()I
+
+    .line 31
+    move-result v6
+
+    .line 32
+    invoke-direct {v3, v4, v5, v6}, Lorg/mozilla/javascript/v8dtoa/DiyFp;-><init>(JI)V
+
+    .line 35
+    invoke-static {v3, v2}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->minus(Lorg/mozilla/javascript/v8dtoa/DiyFp;Lorg/mozilla/javascript/v8dtoa/DiyFp;)Lorg/mozilla/javascript/v8dtoa/DiyFp;
+
+    .line 38
+    move-result-object v2
+
+    .line 39
+    new-instance v4, Lorg/mozilla/javascript/v8dtoa/DiyFp;
+
+    .line 41
+    invoke-virtual {v0}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->e()I
+
+    .line 44
+    move-result v5
+
+    .line 45
+    neg-int v5, v5
+
+    .line 46
+    const-wide/16 v6, 0x1
+
+    .line 48
+    shl-long v11, v6, v5
+
+    .line 50
+    invoke-virtual {v0}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->e()I
+
+    .line 53
+    move-result v5
+
+    .line 54
+    invoke-direct {v4, v11, v12, v5}, Lorg/mozilla/javascript/v8dtoa/DiyFp;-><init>(JI)V
+
+    .line 57
+    invoke-virtual {v3}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->f()J
+
+    .line 60
+    move-result-wide v11
+
+    .line 61
+    invoke-virtual {v4}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->e()I
+
+    .line 64
+    move-result v5
+
+    .line 65
+    neg-int v5, v5
+
+    .line 66
+    ushr-long/2addr v11, v5
+
+    .line 67
+    const-wide v13, 0xffffffffL
+
+    .line 72
+    and-long/2addr v11, v13
+
+    .line 73
+    long-to-int v5, v11
+
+    .line 74
+    invoke-virtual {v3}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->f()J
+
+    .line 77
+    move-result-wide v11
+
+    .line 78
+    invoke-virtual {v4}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->f()J
+
+    .line 81
+    move-result-wide v15
+
+    .line 82
+    sub-long/2addr v15, v6
+
+    .line 83
+    and-long/2addr v11, v15
+
+    .line 84
+    invoke-virtual {v4}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->e()I
+
+    .line 87
+    move-result v8
+
+    .line 88
+    neg-int v8, v8
+
+    .line 89
+    rsub-int/lit8 v8, v8, 0x40
+
+    .line 91
+    invoke-static {v5, v8}, Lorg/mozilla/javascript/v8dtoa/FastDtoa;->biggestPowerTen(II)J
+
+    .line 94
+    move-result-wide v15
+
+    .line 95
+    const/16 v8, 0x20
+
+    .line 97
+    ushr-long v17, v15, v8
+
+    .line 99
+    move-wide/from16 v19, v6
+
+    .line 101
+    and-long v6, v17, v13
+
+    .line 103
+    long-to-int v6, v6
+
+    .line 104
+    and-long v7, v15, v13
+
+    .line 106
+    long-to-int v7, v7
+
+    .line 107
+    const/4 v8, 0x1
+
+    .line 108
+    add-int/2addr v7, v8
+
+    .line 109
+    :goto_0
+    if-lez v7, :cond_1
+
+    .line 111
+    div-int v15, v5, v6
+
+    .line 113
+    add-int/lit8 v15, v15, 0x30
+
+    .line 115
+    int-to-char v15, v15
+
+    .line 116
+    invoke-virtual {v1, v15}, Lorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;->append(C)V
+
+    .line 119
+    rem-int/2addr v5, v6
+
+    .line 120
+    add-int/lit8 v7, v7, -0x1
+
+    .line 122
+    move/from16 p0, v8
+
+    .line 124
+    int-to-long v8, v5
+
+    .line 125
+    invoke-virtual {v4}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->e()I
+
+    .line 128
+    move-result v10
+
+    .line 129
+    neg-int v10, v10
+
+    .line 130
+    shl-long/2addr v8, v10
+
+    .line 131
+    add-long/2addr v8, v11
+
+    .line 132
+    invoke-virtual {v2}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->f()J
+
+    .line 135
+    move-result-wide v17
+
+    .line 136
+    cmp-long v10, v8, v17
+
+    .line 138
+    if-gez v10, :cond_0
+
+    .line 140
+    iget v5, v1, Lorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;->end:I
+
+    .line 142
+    sub-int v5, v5, p4
+
+    .line 144
+    add-int/2addr v5, v7
+
+    .line 145
+    iput v5, v1, Lorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;->point:I
+
+    .line 147
+    invoke-static {v3, v0}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->minus(Lorg/mozilla/javascript/v8dtoa/DiyFp;Lorg/mozilla/javascript/v8dtoa/DiyFp;)Lorg/mozilla/javascript/v8dtoa/DiyFp;
+
+    .line 150
+    move-result-object v0
+
+    .line 151
+    invoke-virtual {v0}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->f()J
+
+    .line 154
+    move-result-wide v10
+
+    .line 155
+    move-object v0, v4
+
+    .line 156
+    invoke-virtual {v2}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->f()J
+
+    .line 159
+    move-result-wide v3
+
+    .line 160
+    int-to-long v5, v6
+
+    .line 161
+    invoke-virtual {v0}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->e()I
+
+    .line 164
+    move-result v0
+
+    .line 165
+    neg-int v0, v0
+
+    .line 166
+    shl-long/2addr v5, v0
+
+    .line 167
+    move-wide/from16 v21, v8
+
+    .line 169
+    move-wide v7, v5
+
+    .line 170
+    move-wide/from16 v5, v21
+
+    .line 172
+    move-object v0, v1
+
+    .line 173
+    move-wide v1, v10
+
+    .line 174
+    const-wide/16 v9, 0x1
+
+    .line 176
+    invoke-static/range {v0 .. v10}, Lorg/mozilla/javascript/v8dtoa/FastDtoa;->roundWeed(Lorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;JJJJJ)Z
+
+    .line 179
+    move-result v0
+
+    .line 180
+    return v0
+
+    .line 181
+    :cond_0
+    const-wide/16 v15, 0x1
+
+    .line 183
+    div-int/lit8 v6, v6, 0xa
+
+    .line 185
+    move/from16 v8, p0
+
+    .line 187
+    move-wide v9, v15
+
+    .line 188
+    goto :goto_0
+
+    .line 189
+    :cond_1
+    move/from16 p0, v8
+
+    .line 191
+    move-wide v15, v9
+
+    .line 192
+    :goto_1
+    const-wide/16 v5, 0x5
+
+    .line 194
+    mul-long/2addr v11, v5
+
+    .line 195
+    mul-long/2addr v9, v5
+
+    .line 196
+    invoke-virtual {v2}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->f()J
+
+    .line 199
+    move-result-wide v15
+
+    .line 200
+    mul-long/2addr v5, v15
+
+    .line 201
+    invoke-virtual {v2, v5, v6}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->setF(J)V
+
+    .line 204
+    invoke-virtual {v2}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->e()I
+
+    .line 207
+    move-result v5
+
+    .line 208
+    add-int/lit8 v5, v5, 0x1
+
+    .line 210
+    invoke-virtual {v2, v5}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->setE(I)V
+
+    .line 213
+    invoke-virtual {v4}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->f()J
+
+    .line 216
+    move-result-wide v5
+
+    .line 217
+    ushr-long v5, v5, p0
+
+    .line 219
+    invoke-virtual {v4, v5, v6}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->setF(J)V
+
+    .line 222
+    invoke-virtual {v4}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->e()I
+
+    .line 225
+    move-result v5
+
+    .line 226
+    add-int/lit8 v5, v5, 0x1
+
+    .line 228
+    invoke-virtual {v4, v5}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->setE(I)V
+
+    .line 231
+    invoke-virtual {v4}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->e()I
+
+    .line 234
+    move-result v5
+
+    .line 235
+    neg-int v5, v5
+
+    .line 236
+    ushr-long v5, v11, v5
+
+    .line 238
+    and-long/2addr v5, v13
+
+    .line 239
+    long-to-int v5, v5
+
+    .line 240
+    add-int/lit8 v5, v5, 0x30
+
+    .line 242
+    int-to-char v5, v5
+
+    .line 243
+    invoke-virtual {v1, v5}, Lorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;->append(C)V
+
+    .line 246
+    invoke-virtual {v4}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->f()J
+
+    .line 249
+    move-result-wide v5
+
+    .line 250
+    sub-long v5, v5, v19
+
+    .line 252
+    and-long/2addr v5, v11
+
+    .line 253
+    add-int/lit8 v7, v7, -0x1
+
+    .line 255
+    invoke-virtual {v2}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->f()J
+
+    .line 258
+    move-result-wide v11
+
+    .line 259
+    cmp-long v8, v5, v11
+
+    .line 261
+    if-gez v8, :cond_2
+
+    .line 263
+    iget v8, v1, Lorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;->end:I
+
+    .line 265
+    sub-int v8, v8, p4
+
+    .line 267
+    add-int/2addr v8, v7
+
+    .line 268
+    iput v8, v1, Lorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;->point:I
+
+    .line 270
+    invoke-static {v3, v0}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->minus(Lorg/mozilla/javascript/v8dtoa/DiyFp;Lorg/mozilla/javascript/v8dtoa/DiyFp;)Lorg/mozilla/javascript/v8dtoa/DiyFp;
+
+    .line 273
+    move-result-object v0
+
+    .line 274
+    invoke-virtual {v0}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->f()J
+
+    .line 277
+    move-result-wide v7
+
+    .line 278
+    mul-long/2addr v7, v9
+
+    .line 279
+    move-object v11, v4
+
+    .line 280
+    invoke-virtual {v2}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->f()J
+
+    .line 283
+    move-result-wide v3
+
+    .line 284
+    move-wide v1, v7
+
+    .line 285
+    invoke-virtual {v11}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->f()J
+
+    .line 288
+    move-result-wide v7
+
+    .line 289
+    move-object/from16 v0, p3
+
+    .line 291
+    invoke-static/range {v0 .. v10}, Lorg/mozilla/javascript/v8dtoa/FastDtoa;->roundWeed(Lorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;JJJJJ)Z
+
+    .line 294
+    move-result v0
+
+    .line 295
+    return v0
+
+    .line 296
+    :cond_2
+    move-object/from16 v1, p3
+
+    .line 298
+    move-wide v11, v5
+
+    .line 299
+    goto :goto_1
+.end method
+
+.method public static dtoa(DLorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;)Z
+    .locals 0
+
+    .line 1
+    invoke-static {p0, p1, p2}, Lorg/mozilla/javascript/v8dtoa/FastDtoa;->grisu3(DLorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;)Z
+
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static grisu3(DLorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;)Z
+    .locals 5
+
+    .line 1
+    invoke-static {p0, p1}, Ljava/lang/Double;->doubleToLongBits(D)J
+
+    .line 4
+    move-result-wide p0
+
+    .line 5
+    invoke-static {p0, p1}, Lorg/mozilla/javascript/v8dtoa/DoubleHelper;->asNormalizedDiyFp(J)Lorg/mozilla/javascript/v8dtoa/DiyFp;
+
+    .line 8
+    move-result-object v0
+
+    .line 9
+    new-instance v1, Lorg/mozilla/javascript/v8dtoa/DiyFp;
+
+    .line 11
+    invoke-direct {v1}, Lorg/mozilla/javascript/v8dtoa/DiyFp;-><init>()V
+
+    .line 14
+    new-instance v2, Lorg/mozilla/javascript/v8dtoa/DiyFp;
+
+    .line 16
+    invoke-direct {v2}, Lorg/mozilla/javascript/v8dtoa/DiyFp;-><init>()V
+
+    .line 19
+    invoke-static {p0, p1, v1, v2}, Lorg/mozilla/javascript/v8dtoa/DoubleHelper;->normalizedBoundaries(JLorg/mozilla/javascript/v8dtoa/DiyFp;Lorg/mozilla/javascript/v8dtoa/DiyFp;)V
+
+    .line 22
+    new-instance p0, Lorg/mozilla/javascript/v8dtoa/DiyFp;
+
+    .line 24
+    invoke-direct {p0}, Lorg/mozilla/javascript/v8dtoa/DiyFp;-><init>()V
+
+    .line 27
+    invoke-virtual {v0}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->e()I
+
+    .line 30
+    move-result p1
+
+    .line 31
+    add-int/lit8 p1, p1, 0x40
+
+    .line 33
+    const/16 v3, -0x3c
+
+    .line 35
+    const/16 v4, -0x20
+
+    .line 37
+    invoke-static {p1, v3, v4, p0}, Lorg/mozilla/javascript/v8dtoa/CachedPowers;->getCachedPower(IIILorg/mozilla/javascript/v8dtoa/DiyFp;)I
+
+    .line 40
+    move-result p1
+
+    .line 41
+    invoke-static {v0, p0}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->times(Lorg/mozilla/javascript/v8dtoa/DiyFp;Lorg/mozilla/javascript/v8dtoa/DiyFp;)Lorg/mozilla/javascript/v8dtoa/DiyFp;
+
+    .line 44
+    move-result-object v0
+
+    .line 45
+    invoke-static {v1, p0}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->times(Lorg/mozilla/javascript/v8dtoa/DiyFp;Lorg/mozilla/javascript/v8dtoa/DiyFp;)Lorg/mozilla/javascript/v8dtoa/DiyFp;
+
+    .line 48
+    move-result-object v1
+
+    .line 49
+    invoke-static {v2, p0}, Lorg/mozilla/javascript/v8dtoa/DiyFp;->times(Lorg/mozilla/javascript/v8dtoa/DiyFp;Lorg/mozilla/javascript/v8dtoa/DiyFp;)Lorg/mozilla/javascript/v8dtoa/DiyFp;
+
+    .line 52
+    move-result-object p0
+
+    .line 53
+    invoke-static {v1, v0, p0, p2, p1}, Lorg/mozilla/javascript/v8dtoa/FastDtoa;->digitGen(Lorg/mozilla/javascript/v8dtoa/DiyFp;Lorg/mozilla/javascript/v8dtoa/DiyFp;Lorg/mozilla/javascript/v8dtoa/DiyFp;Lorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;I)Z
+
+    .line 56
+    move-result p0
+
+    .line 57
+    return p0
+.end method
+
+.method public static numberToString(D)Ljava/lang/String;
+    .locals 1
+
+    .line 21
+    new-instance v0, Lorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;
+
+    invoke-direct {v0}, Lorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;-><init>()V
+
+    .line 22
+    invoke-static {p0, p1, v0}, Lorg/mozilla/javascript/v8dtoa/FastDtoa;->numberToString(DLorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    invoke-virtual {v0}, Lorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;->format()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public static numberToString(DLorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;)Z
+    .locals 2
+
+    .line 1
+    invoke-virtual {p2}, Lorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;->reset()V
+
+    .line 4
+    const-wide/16 v0, 0x0
+
+    .line 6
+    cmpg-double v0, p0, v0
+
+    .line 8
+    if-gez v0, :cond_0
+
+    .line 10
+    const/16 v0, 0x2d
+
+    .line 12
+    invoke-virtual {p2, v0}, Lorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;->append(C)V
+
+    .line 15
+    neg-double p0, p0
+
+    .line 16
+    :cond_0
+    invoke-static {p0, p1, p2}, Lorg/mozilla/javascript/v8dtoa/FastDtoa;->dtoa(DLorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;)Z
+
+    .line 19
+    move-result p0
+
+    .line 20
+    return p0
+.end method
+
+.method public static roundWeed(Lorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;JJJJJ)Z
+    .locals 10
+
+    .line 1
+    sub-long v0, p1, p9
+
+    .line 3
+    add-long p1, p1, p9
+
+    .line 5
+    move-wide v2, p5
+
+    .line 6
+    :goto_0
+    cmp-long v4, v2, v0
+
+    .line 8
+    if-gez v4, :cond_1
+
+    .line 10
+    sub-long v4, p3, v2
+
+    .line 12
+    cmp-long v4, v4, p7
+
+    .line 14
+    if-ltz v4, :cond_1
+
+    .line 16
+    add-long v4, v2, p7
+
+    .line 18
+    cmp-long v6, v4, v0
+
+    .line 20
+    if-ltz v6, :cond_0
+
+    .line 22
+    sub-long v6, v0, v2
+
+    .line 24
+    sub-long v8, v4, v0
+
+    .line 26
+    cmp-long v6, v6, v8
+
+    .line 28
+    if-ltz v6, :cond_1
+
+    .line 30
+    :cond_0
+    invoke-virtual {p0}, Lorg/mozilla/javascript/v8dtoa/FastDtoaBuilder;->decreaseLast()V
+
+    .line 33
+    move-wide v2, v4
+
+    .line 34
+    goto :goto_0
+
+    .line 35
+    :cond_1
+    cmp-long p0, v2, p1
+
+    .line 37
+    const/4 v0, 0x0
+
+    .line 38
+    if-gez p0, :cond_3
+
+    .line 40
+    sub-long v4, p3, v2
+
+    .line 42
+    cmp-long p0, v4, p7
+
+    .line 44
+    if-ltz p0, :cond_3
+
+    .line 46
+    add-long v4, v2, p7
+
+    .line 48
+    cmp-long p0, v4, p1
+
+    .line 50
+    if-ltz p0, :cond_2
+
+    .line 52
+    sub-long v6, p1, v2
+
+    .line 54
+    sub-long/2addr v4, p1
+
+    .line 55
+    cmp-long p0, v6, v4
+
+    .line 57
+    if-lez p0, :cond_3
+
+    .line 59
+    :cond_2
+    return v0
+
+    .line 60
+    :cond_3
+    const-wide/16 p0, 0x2
+
+    .line 62
+    mul-long p0, p0, p9
+
+    .line 64
+    cmp-long p0, p0, v2
+
+    .line 66
+    if-gtz p0, :cond_4
+
+    .line 68
+    const-wide/16 p0, 0x4
+
+    .line 70
+    mul-long p0, p0, p9
+
+    .line 72
+    sub-long p0, p3, p0
+
+    .line 74
+    cmp-long p0, v2, p0
+
+    .line 76
+    if-gtz p0, :cond_4
+
+    .line 78
+    const/4 p0, 0x1
+
+    .line 79
+    return p0
+
+    .line 80
+    :cond_4
+    return v0
+.end method
+
+.method private static uint64_lte(JJ)Z
+    .locals 5
+
+    .line 1
+    cmp-long v0, p0, p2
+
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    if-eqz v0, :cond_4
+
+    .line 6
+    const/4 v2, 0x0
+
+    .line 7
+    if-gez v0, :cond_0
+
+    .line 9
+    move v0, v1
+
+    .line 10
+    goto :goto_0
+
+    .line 11
+    :cond_0
+    move v0, v2
+
+    .line 12
+    :goto_0
+    const-wide/16 v3, 0x0
+
+    .line 14
+    cmp-long p0, p0, v3
+
+    .line 16
+    if-gez p0, :cond_1
+
+    .line 18
+    move p0, v1
+
+    .line 19
+    goto :goto_1
+
+    .line 20
+    :cond_1
+    move p0, v2
+
+    .line 21
+    :goto_1
+    xor-int/2addr p0, v0
+
+    .line 22
+    cmp-long p1, p2, v3
+
+    .line 24
+    if-gez p1, :cond_2
+
+    .line 26
+    move p1, v1
+
+    .line 27
+    goto :goto_2
+
+    .line 28
+    :cond_2
+    move p1, v2
+
+    .line 29
+    :goto_2
+    xor-int/2addr p0, p1
+
+    .line 30
+    if-eqz p0, :cond_3
+
+    .line 32
+    goto :goto_3
+
+    .line 33
+    :cond_3
+    return v2
+
+    .line 34
+    :cond_4
+    :goto_3
+    return v1
+.end method

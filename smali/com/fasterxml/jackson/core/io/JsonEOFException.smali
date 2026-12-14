@@ -1,0 +1,38 @@
+.class public Lcom/fasterxml/jackson/core/io/JsonEOFException;
+.super Lcom/fasterxml/jackson/core/JsonParseException;
+.source "r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d"
+
+
+# static fields
+.field private static final serialVersionUID:J = 0x1L
+
+
+# instance fields
+.field protected final _token:Lcom/fasterxml/jackson/core/JsonToken;
+
+
+# direct methods
+.method public constructor <init>(Lcom/fasterxml/jackson/core/JsonParser;Lcom/fasterxml/jackson/core/JsonToken;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p3}, Lcom/fasterxml/jackson/core/JsonParseException;-><init>(Lcom/fasterxml/jackson/core/JsonParser;Ljava/lang/String;)V
+
+    .line 4
+    iput-object p2, p0, Lcom/fasterxml/jackson/core/io/JsonEOFException;->_token:Lcom/fasterxml/jackson/core/JsonToken;
+
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public getTokenBeingDecoded()Lcom/fasterxml/jackson/core/JsonToken;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/fasterxml/jackson/core/io/JsonEOFException;->_token:Lcom/fasterxml/jackson/core/JsonToken;
+
+    .line 3
+    return-object p0
+.end method

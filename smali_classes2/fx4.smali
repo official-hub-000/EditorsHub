@@ -1,0 +1,164 @@
+.class public final synthetic Lfx4;
+.super Ljava/lang/Object;
+.source "r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d"
+
+# interfaces
+.implements Lws4;
+
+
+# instance fields
+.field public final synthetic f:I
+
+.field public final synthetic i:Lab6;
+
+.field public final synthetic j:Lvz6;
+
+.field public final synthetic k:Z
+
+.field public final synthetic l:I
+
+.field public final synthetic m:I
+
+
+# direct methods
+.method public synthetic constructor <init>(Lab6;Lvz6;ZIII)V
+    .locals 0
+
+    .line 1
+    iput p6, p0, Lfx4;->f:I
+
+    .line 3
+    iput-object p1, p0, Lfx4;->i:Lab6;
+
+    .line 5
+    iput-object p2, p0, Lfx4;->j:Lvz6;
+
+    .line 7
+    iput-boolean p3, p0, Lfx4;->k:Z
+
+    .line 9
+    iput p4, p0, Lfx4;->l:I
+
+    .line 11
+    iput p5, p0, Lfx4;->m:I
+
+    .line 13
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 16
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 16
+
+    .line 1
+    move-object/from16 v0, p0
+
+    .line 3
+    iget v1, v0, Lfx4;->f:I
+
+    .line 5
+    sget-object v2, Laxa;->a:Laxa;
+
+    .line 7
+    iget v3, v0, Lfx4;->l:I
+
+    .line 9
+    packed-switch v1, :pswitch_data_0
+
+    .line 12
+    move-object/from16 v7, p1
+
+    .line 14
+    check-cast v7, Lbp1;
+
+    .line 16
+    move-object/from16 v1, p2
+
+    .line 18
+    check-cast v1, Ljava/lang/Integer;
+
+    .line 20
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 23
+    or-int/lit8 v1, v3, 0x1
+
+    .line 25
+    invoke-static {v1}, Ldq8;->W(I)I
+
+    .line 28
+    move-result v8
+
+    .line 29
+    iget-object v4, v0, Lfx4;->i:Lab6;
+
+    .line 31
+    iget-object v5, v0, Lfx4;->j:Lvz6;
+
+    .line 33
+    iget-boolean v6, v0, Lfx4;->k:Z
+
+    .line 35
+    iget v9, v0, Lfx4;->m:I
+
+    .line 37
+    invoke-static/range {v4 .. v9}, Lsx1;->l(Lab6;Lvz6;ZLbp1;II)V
+
+    .line 40
+    return-object v2
+
+    .line 41
+    :pswitch_0
+    move-object/from16 v13, p1
+
+    .line 43
+    check-cast v13, Lbp1;
+
+    .line 45
+    move-object/from16 v1, p2
+
+    .line 47
+    check-cast v1, Ljava/lang/Integer;
+
+    .line 49
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 52
+    or-int/lit8 v1, v3, 0x1
+
+    .line 54
+    invoke-static {v1}, Ldq8;->W(I)I
+
+    .line 57
+    move-result v14
+
+    .line 58
+    iget-object v10, v0, Lfx4;->i:Lab6;
+
+    .line 60
+    iget-object v11, v0, Lfx4;->j:Lvz6;
+
+    .line 62
+    iget-boolean v12, v0, Lfx4;->k:Z
+
+    .line 64
+    iget v15, v0, Lfx4;->m:I
+
+    .line 66
+    invoke-static/range {v10 .. v15}, Lsx1;->l(Lab6;Lvz6;ZLbp1;II)V
+
+    .line 69
+    return-object v2
+
+    nop
+
+    .line 71
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

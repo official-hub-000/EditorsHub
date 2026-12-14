@@ -1,0 +1,54 @@
+package defpackage;
+
+import android.content.Context;
+import android.content.pm.PackageManager;
+import android.content.pm.ProviderInfo;
+import android.net.Uri;
+import android.os.Build;
+import android.util.Log;
+import org.mozilla.javascript.Token;
+
+/* JADX INFO: compiled from: r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class sib {
+    public static volatile kjb a = jjb.f;
+    public static final Object b = new Object();
+
+    /* JADX WARN: Code duplicated, block: B:29:0x0079 A[Catch: all -> 0x004b, TRY_LEAVE, TryCatch #1 {all -> 0x004b, blocks: (B:12:0x0035, B:14:0x003d, B:15:0x0049, B:19:0x004d, B:21:0x0059, B:25:0x0069, B:27:0x006f, B:34:0x008a, B:35:0x0095, B:29:0x0079, B:30:0x007d, B:31:0x0083), top: B:43:0x0035 }] */
+    /* JADX WARN: Code duplicated, block: B:33:0x0089  */
+    public static boolean a(Context context, Uri uri) {
+        String authority = uri.getAuthority();
+        boolean z = false;
+        if (!"com.google.android.gms.phenotype".equals(authority)) {
+            Log.e("PhenotypeClientHelper", String.valueOf(authority).concat(" is an unsupported authority. Only com.google.android.gms.phenotype authority is supported."));
+            return false;
+        }
+        if (a.c()) {
+            return ((Boolean) a.b()).booleanValue();
+        }
+        synchronized (b) {
+            try {
+                if (a.c()) {
+                    return ((Boolean) a.b()).booleanValue();
+                }
+                if (!"com.google.android.gms".equals(context.getPackageName())) {
+                    ProviderInfo providerInfoResolveContentProvider = context.getPackageManager().resolveContentProvider("com.google.android.gms.phenotype", Build.VERSION.SDK_INT < 29 ? 0 : 268435456);
+                    if (providerInfoResolveContentProvider != null && "com.google.android.gms".equals(providerInfoResolveContentProvider.packageName)) {
+                        try {
+                            if ((context.getPackageManager().getApplicationInfo("com.google.android.gms", 0).flags & Token.FINALLY) != 0) {
+                                z = true;
+                            }
+                        } catch (PackageManager.NameNotFoundException unused) {
+                        }
+                    }
+                } else if ((context.getPackageManager().getApplicationInfo("com.google.android.gms", 0).flags & Token.FINALLY) != 0) {
+                    z = true;
+                }
+                a = new ljb(Boolean.valueOf(z));
+                return ((Boolean) a.b()).booleanValue();
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+}

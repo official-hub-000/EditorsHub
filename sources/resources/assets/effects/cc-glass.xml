@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  CC Glass (Cycore) — aproximação por melhor esforço.
+
+  AVISO HONESTO: não é um porte medido contra o plugin nativo do After
+  Effects (sem AE nesta sessão para comparar). A ideia do CC Glass é a
+  clássica técnica de "bump map": uma camada de altura (preto = baixo,
+  branco = alto) vira uma superfície com relevo — refrata o que está embaixo
+  e ganha um brilho especular, como vidro texturizado sobre a imagem.
+
+  Sem mapa escolhido, a textura cai no PRÓPRIO conteúdo (promessa do motor,
+  ver COMO-CRIAR-UM-EFEITO.md) — então o efeito funciona mesmo sem segunda
+  camada, refratando a imagem pelo relevo da sua própria luminância.
+-->
+<effect
+    id="nova.effect.ccglass"
+    name="CC Glass"
+    name-en="CC Glass"
+    desc="Refrata a imagem por um relevo (mapa de altura) e acrescenta brilho especular — vidro texturizado. Aproximação, não um porte medido."
+    desc-en="Refracts the image through a height map and adds a specular highlight — textured glass. Best-effort approximation, not a measured port."
+    category="stylize"
+    tags="cc glass,vidro,glass,relevo,bump,bump map,especular,cycore,texture">
+
+    <params>
+        <texture id="inputImg" src="content" />
+        <texture id="bumpImg" src="layer" label="Mapa de relevo (opcional)" />
+
+        <slider id="bumpHeight" label="Altura do relevo"
+                default="12.0" min="0.0" max="60.0" step="0.5" snap="0.0" />
+
+        <slider id="refraction" label="Refração"
+                default="1.0" min="0.0" max="4.0" step="0.05" snap="1.0" />
+
+        <slider id="specularIntensity" label="Brilho especular"
+                default="0.6" min="0.0" max="2.0" step="0.02" snap="0.0" />
+
+        <slider id="shininess" label="Concentração do brilho"
+                default="24.0" min="1.0" max="128.0" step="1.0" group="Avançado" />
+
+        <slider id="lightAngle" label="Ângulo da luz"
+                default="135.0" min="-180.0" max="180.0" step="1.0" type="angle"
+                group="Avançado" />
+
+        <color id="specularColor" label="Cor do brilho" default="#FFFFFF" group="Avançado" />
+    </params>
+
+    <shader><![CDATA[
+
+const vec3 LUMA = vec3(0.299, 0.587, 0.114);
+
+float heightAt(vec2 uv) {
+    return dot(texture(bumpImg, uv).rgb, LUMA);
+}
+
+void main() {
+    vec4 base = texture(inputImg, acScreenNorm);
+
+    if (bumpHeight <= 0.0) {
+        fragColor = base;
+        return;
+    }
+
+    // Normal da superfície por diferenças centrais — mesma ideia de um filtro
+    // Sobel, só que com um texel de distância em cada eixo. Em pixels da
+    // COMPOSIÇÃO: acEscalaDePixel converte para o buffer.
+    vec2 texel = acTexelSize * acEscalaDePixel;
+    float hL = heightAt(acScreenNorm - vec2(texel.x, 0.0));
+    float hR = heightAt(acScreenNorm + vec2(texel.x, 0.0));
+    float hD = heightAt(acScreenNorm - vec2(0.0, texel.y));
+    float hU = heightAt(acScreenNorm + vec2(0.0, texel.y));
+
+    vec2 gradient = vec2(hR - hL, hU - hD);
+    vec3 normal = normalize(vec3(-gradient * bumpHeight, 1.0));
+
+    // Refração: desloca a leitura da imagem na direção da inclinação da
+    // superfície — quanto mais inclinado o relevo, mais o vidro "dobra" o
+    // que está atrás.
+    vec2 refractUv = acScreenNorm + normal.xy * refraction * texel * bumpHeight;
+    vec4 refracted = texture(inputImg, clamp(refractUv, 0.0, 1.0));
+
+    // Brilho especular Blinn-Phong simplificado: luz direcional fixa (sem
+    // profundidade de cena, então a "câmera" é sempre de frente).
+    float rad = radians(lightAngle);
+    vec3 lightDir = normalize(vec3(cos(rad), sin(rad), 1.0));
+    vec3 viewDir = vec3(0.0, 0.0, 1.0);
+    vec3 halfDir = normalize(lightDir + viewDir);
+    float spec = pow(max(dot(normal, halfDir), 0.0), shininess) * specularIntensity;
+
+    vec3 rgb = clamp(refracted.rgb + specularColor.rgb * spec, 0.0, 1.0);
+    fragColor = vec4(rgb, base.a);
+}
+
+    ]]></shader>
+</effect>
+

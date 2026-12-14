@@ -1,0 +1,69 @@
+.class public final Lht5;
+.super Lpt5;
+.source "r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d"
+
+
+# annotations
+.annotation runtime Lup9;
+    with = Lit5;
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Lht5;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lht5;
+
+    .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    sput-object v0, Lht5;->INSTANCE:Lht5;
+
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "null"
+
+    .line 3
+    return-object p0
+.end method
+
+.method public final d()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final serializer()Ljw5;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljw5;"
+        }
+    .end annotation
+
+    .line 1
+    sget-object p0, Lit5;->a:Lit5;
+
+    .line 3
+    return-object p0
+.end method

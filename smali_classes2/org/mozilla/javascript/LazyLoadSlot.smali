@@ -1,0 +1,71 @@
+.class public Lorg/mozilla/javascript/LazyLoadSlot;
+.super Lorg/mozilla/javascript/Slot;
+.source "r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d"
+
+
+# direct methods
+.method public constructor <init>(Lorg/mozilla/javascript/Slot;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1}, Lorg/mozilla/javascript/Slot;-><init>(Lorg/mozilla/javascript/Slot;)V
+
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public getValue(Lorg/mozilla/javascript/Scriptable;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget-object p1, p0, Lorg/mozilla/javascript/Slot;->value:Ljava/lang/Object;
+
+    .line 3
+    instance-of v0, p1, Lorg/mozilla/javascript/LazilyLoadedCtor;
+
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 7
+    check-cast p1, Lorg/mozilla/javascript/LazilyLoadedCtor;
+
+    .line 9
+    :try_start_0
+    invoke-virtual {p1}, Lorg/mozilla/javascript/LazilyLoadedCtor;->init()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 12
+    invoke-virtual {p1}, Lorg/mozilla/javascript/LazilyLoadedCtor;->getValue()Ljava/lang/Object;
+
+    .line 15
+    move-result-object p1
+
+    .line 16
+    iput-object p1, p0, Lorg/mozilla/javascript/Slot;->value:Ljava/lang/Object;
+
+    .line 18
+    return-object p1
+
+    .line 19
+    :catchall_0
+    move-exception v0
+
+    .line 20
+    invoke-virtual {p1}, Lorg/mozilla/javascript/LazilyLoadedCtor;->getValue()Ljava/lang/Object;
+
+    .line 23
+    move-result-object p1
+
+    .line 24
+    iput-object p1, p0, Lorg/mozilla/javascript/Slot;->value:Ljava/lang/Object;
+
+    .line 26
+    throw v0
+
+    .line 27
+    :cond_0
+    return-object p1
+.end method

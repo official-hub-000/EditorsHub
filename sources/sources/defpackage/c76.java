@@ -1,0 +1,101 @@
+package defpackage;
+
+import java.util.Set;
+
+/* JADX INFO: compiled from: r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class c76 {
+    public static final int A;
+    public static final int B;
+    public static final int C;
+    public static final int D;
+    public static final int E;
+    public static final int F;
+    public static final int G;
+    public static final Set H;
+    public static final d4a I;
+    public static final d4a J;
+    public static final int a;
+    public static final int b;
+    public static final int c;
+    public static final int d;
+    public static final int e;
+    public static final int f;
+    public static final int g;
+    public static final int h;
+    public static final int i;
+    public static final int j;
+    public static final int k;
+    public static final int l;
+    public static final int m;
+    public static final int n;
+    public static final int o;
+    public static final int p;
+    public static final int q;
+    public static final int r;
+    public static final int s;
+    public static final int t;
+    public static final int u;
+    public static final int v;
+    public static final int w;
+    public static final int x;
+    public static final int y;
+    public static final int z;
+
+    static {
+        xb9.a("Egg!");
+        xb9.a("Fold");
+        xb9.a("Item");
+        xb9.a("Sfdr");
+        xb9.a("idta");
+        xb9.a("cdta");
+        xb9.a("Layr");
+        xb9.a("ldta");
+        xb9.a("SecL");
+        xb9.a("Pin ");
+        a = xb9.a("sspc");
+        xb9.a("opti");
+        xb9.a("Als2");
+        xb9.a("alas");
+        b = xb9.a("tdgp");
+        c = xb9.a("tdmn");
+        d = xb9.a("tdsb");
+        e = xb9.a("tdsn");
+        f = xb9.a("tdbs");
+        g = xb9.a("aRbs");
+        h = xb9.a("mkif");
+        i = xb9.a("aRbp");
+        j = xb9.a("tdb4");
+        k = xb9.a("cdat");
+        l = xb9.a("tdpi");
+        m = xb9.a("list");
+        n = xb9.a("lhd3");
+        o = xb9.a("ldat");
+        p = xb9.a("fnam");
+        q = xb9.a("sdat");
+        r = xb9.a("parT");
+        s = xb9.a("pard");
+        t = xb9.a("otst");
+        u = xb9.a("otky");
+        v = xb9.a("otda");
+        xb9.a("mrst");
+        xb9.a("mrky");
+        xb9.a("Nmrd");
+        xb9.a("NmHd");
+        w = xb9.a("omks");
+        x = xb9.a("shap");
+        y = xb9.a("shph");
+        z = xb9.a("btdk");
+        A = xb9.a("FaFX");
+        B = xb9.a("besc");
+        C = xb9.a("beso");
+        D = xb9.a("tdsp");
+        E = xb9.a("tdsi");
+        F = xb9.a("tdix");
+        G = xb9.a("btgu");
+        H = ka0.Z0(new String[]{"ADBE Text Anchor Point Option", "ADBE Text Anchor Point Align"});
+        ru1.c(vr5.d, new jz5(19));
+        I = new d4a(new qs5(16));
+        J = new d4a(new qs5(17));
+    }
+}

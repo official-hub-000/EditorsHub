@@ -1,0 +1,154 @@
+.class public final Lcom/novaeditor/model/DirectionalBlurDoAe$Geometria;
+.super Ljava/lang/Object;
+.source "r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/novaeditor/model/DirectionalBlurDoAe;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Geometria"
+.end annotation
+
+
+# static fields
+.field public static final $stable:I
+
+
+# instance fields
+.field private final ativo:Z
+
+.field private final base:F
+
+.field private final dIda:I
+
+.field private final eixoH:Z
+
+.field private final largura:I
+
+.field private final offLinha:F
+
+.field private final raio:F
+
+.field private final s:F
+
+
+# direct methods
+.method public constructor <init>(ZZFFFIFI)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    iput-boolean p1, p0, Lcom/novaeditor/model/DirectionalBlurDoAe$Geometria;->ativo:Z
+
+    .line 6
+    iput-boolean p2, p0, Lcom/novaeditor/model/DirectionalBlurDoAe$Geometria;->eixoH:Z
+
+    .line 8
+    iput p3, p0, Lcom/novaeditor/model/DirectionalBlurDoAe$Geometria;->s:F
+
+    .line 10
+    iput p4, p0, Lcom/novaeditor/model/DirectionalBlurDoAe$Geometria;->base:F
+
+    .line 12
+    iput p5, p0, Lcom/novaeditor/model/DirectionalBlurDoAe$Geometria;->offLinha:F
+
+    .line 14
+    iput p6, p0, Lcom/novaeditor/model/DirectionalBlurDoAe$Geometria;->dIda:I
+
+    .line 16
+    iput p7, p0, Lcom/novaeditor/model/DirectionalBlurDoAe$Geometria;->raio:F
+
+    .line 18
+    iput p8, p0, Lcom/novaeditor/model/DirectionalBlurDoAe$Geometria;->largura:I
+
+    .line 20
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getAtivo()Z
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Lcom/novaeditor/model/DirectionalBlurDoAe$Geometria;->ativo:Z
+
+    .line 3
+    return p0
+.end method
+
+.method public final getBase()F
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lcom/novaeditor/model/DirectionalBlurDoAe$Geometria;->base:F
+
+    .line 3
+    return p0
+.end method
+
+.method public final getDIda()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lcom/novaeditor/model/DirectionalBlurDoAe$Geometria;->dIda:I
+
+    .line 3
+    return p0
+.end method
+
+.method public final getEixoH()Z
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Lcom/novaeditor/model/DirectionalBlurDoAe$Geometria;->eixoH:Z
+
+    .line 3
+    return p0
+.end method
+
+.method public final getLargura()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lcom/novaeditor/model/DirectionalBlurDoAe$Geometria;->largura:I
+
+    .line 3
+    return p0
+.end method
+
+.method public final getOffLinha()F
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lcom/novaeditor/model/DirectionalBlurDoAe$Geometria;->offLinha:F
+
+    .line 3
+    return p0
+.end method
+
+.method public final getRaio()F
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lcom/novaeditor/model/DirectionalBlurDoAe$Geometria;->raio:F
+
+    .line 3
+    return p0
+.end method
+
+.method public final getS()F
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lcom/novaeditor/model/DirectionalBlurDoAe$Geometria;->s:F
+
+    .line 3
+    return p0
+.end method

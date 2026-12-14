@@ -1,0 +1,17 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d */
+/* JADX INFO: loaded from: classes.dex */
+public final class go4 extends xg8 {
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public go4(int i) {
+        super("rememberCoroutineScope left the composition", 1);
+        switch (i) {
+            case 1:
+                super("The coroutine scope left the composition", 1);
+                break;
+            default:
+                break;
+        }
+    }
+}

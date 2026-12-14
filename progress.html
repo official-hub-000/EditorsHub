@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Nova Editor Decompilation Progress</title>
+<style>body{font-family:monospace;background:#111;color:#0f0;padding:20px;} .done{color:#0f0;} .run{color:#ff0;} .pend{color:#888;} button{padding:10px 20px;font-size:16px;margin:5px;}</style></head><body>
+<h1>Nova Editor 0.1118.0 Decompilation Progress</h1>
+<button onclick="location.reload()">Refresh Now</button>
+<h2>Completed</h2>
+<ul>
+<li class="done">apktool decode — DONE</li>
+<li class="done">jadx decompile — 14,977 files — DONE</li>
+<li class="done">rizin arm64-v8a — 13/13 .so — DONE</li>
+</ul>
+<h2>In Progress</h2>
+<ul>
+<li class="run">rizin armeabi-v7a — 11/13 .so (qjs last one) — RUNNING</li>
+</ul>
+<h2>Pending</h2>
+<ul>
+<li class="pend">git init + commit + push — PENDING</li>
+</ul>
+<p>Tap Refresh to update. Auto-refresh every 8s.</p>
+<script>setTimeout(()=>location.reload(),8000);</script>
+</body></html>

@@ -1,0 +1,11 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d */
+/* JADX INFO: loaded from: classes.dex */
+public final class xq2 implements gk5 {
+    public final wq2 a;
+
+    public xq2(wq2 wq2Var) {
+        this.a = wq2Var;
+    }
+}

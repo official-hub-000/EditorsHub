@@ -1,0 +1,66 @@
+version: 3.0.3-dirty
+apkFileName: Nova_Editor_0.1118.0_ModderSU.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 26
+  targetSdkVersion: 37
+versionInfo:
+  versionCode: 1137
+  versionName: 0.1118.0
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- jpg
+- mp4
+- png
+- webp
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- assets/fonts/galeria/Cinzel-Black.otf
+- assets/fonts/galeria/Cinzel-Bold.otf
+- assets/fonts/galeria/Cinzel-Regular.otf
+- assets/fonts/galeria/CinzelDecorative-Bold.otf
+- assets/fonts/galeria/CinzelDecorative-Regular.otf
+- assets/fonts/galeria/Inter-Bold.ttf
+- assets/fonts/galeria/Inter-Regular.ttf
+- assets/fonts/galeria/Lato-Black.ttf
+- assets/fonts/galeria/Lato-Bold.ttf
+- assets/fonts/galeria/Lato-Regular.ttf
+- assets/fonts/galeria/Montserrat-Black.ttf
+- assets/fonts/galeria/Montserrat-Bold.ttf
+- assets/fonts/galeria/Montserrat-ExtraBold.ttf
+- assets/fonts/galeria/Montserrat-Light.ttf
+- assets/fonts/galeria/Montserrat-Medium.ttf
+- assets/fonts/galeria/Montserrat-Regular.ttf
+- assets/fonts/galeria/Montserrat-SemiBold.ttf
+- assets/fonts/galeria/Oswald-Bold.ttf
+- assets/fonts/galeria/Oswald-Regular.ttf
+- assets/fonts/galeria/PlayfairDisplay-Bold.ttf
+- assets/fonts/galeria/PlayfairDisplay-Regular.ttf
+- assets/fonts/galeria/Poppins-Black.ttf
+- assets/fonts/galeria/Poppins-Bold.ttf
+- assets/fonts/galeria/Poppins-ExtraBold.ttf
+- assets/fonts/galeria/Poppins-Light.ttf
+- assets/fonts/galeria/Poppins-Medium.ttf
+- assets/fonts/galeria/Poppins-Regular.ttf
+- assets/fonts/galeria/Poppins-SemiBold.ttf
+- assets/fonts/galeria/Roboto-Bold.ttf
+- assets/fonts/galeria/Roboto-Regular.ttf
+- assets/fonts/nota-de-resgate/AbrilFatface.ttf
+- assets/fonts/nota-de-resgate/Anton.ttf
+- assets/fonts/nota-de-resgate/ArchivoBlack.ttf
+- assets/fonts/nota-de-resgate/Bangers.ttf
+- assets/fonts/nota-de-resgate/BebasNeue.ttf
+- assets/fonts/nota-de-resgate/Caveat.ttf
+- assets/fonts/nota-de-resgate/Kalam.ttf
+- assets/fonts/nota-de-resgate/PermanentMarker.ttf
+- assets/fonts/nota-de-resgate/Righteous.ttf
+- assets/fonts/nota-de-resgate/RockSalt.ttf
+- assets/fonts/nota-de-resgate/SpecialElite.ttf
+- assets/fonts/nota-de-resgate/Staatliches.ttf
+- assets/ia/rife-v4.6.onnx
+- res/font/flow_share_tech_mono.ttf
+- res/raw/ytdlp

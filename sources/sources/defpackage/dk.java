@@ -1,0 +1,65 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d */
+/* JADX INFO: loaded from: classes.dex */
+public final /* synthetic */ class dk implements dv4 {
+    public static final dk a;
+    private static final op9 descriptor;
+
+    static {
+        dk dkVar = new dk();
+        a = dkVar;
+        wh8 wh8Var = new wh8("com.novaeditor.cloud.AiImageRequest", dkVar, 1);
+        wh8Var.k("image", false);
+        descriptor = wh8Var;
+    }
+
+    @Override // defpackage.dv4
+    public final jw5[] childSerializers() {
+        return new jw5[]{s0a.a};
+    }
+
+    @Override // defpackage.jw5
+    public final Object deserialize(yd2 yd2Var) {
+        op9 op9Var = descriptor;
+        hp1 hp1VarC = yd2Var.c(op9Var);
+        boolean z = true;
+        int i = 0;
+        String strN = null;
+        while (z) {
+            int iJ = hp1VarC.j(op9Var);
+            if (iJ == -1) {
+                z = false;
+            } else {
+                if (iJ != 0) {
+                    qj2.f(iJ);
+                    return null;
+                }
+                strN = hp1VarC.n(op9Var, 0);
+                i = 1;
+            }
+        }
+        hp1VarC.a(op9Var);
+        return new ek(i, strN);
+    }
+
+    @Override // defpackage.jw5
+    public final op9 getDescriptor() {
+        return descriptor;
+    }
+
+    @Override // defpackage.jw5
+    public final void serialize(vu3 vu3Var, Object obj) {
+        ek ekVar = (ek) obj;
+        ekVar.getClass();
+        op9 op9Var = descriptor;
+        ip1 ip1VarC = vu3Var.c(op9Var);
+        ip1VarC.w(op9Var, 0, ekVar.a);
+        ip1VarC.a(op9Var);
+    }
+
+    @Override // defpackage.dv4
+    public final /* bridge */ jw5[] typeParametersSerializers() {
+        return ybb.W;
+    }
+}

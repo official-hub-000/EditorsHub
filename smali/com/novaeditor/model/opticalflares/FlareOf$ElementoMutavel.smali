@@ -1,0 +1,166 @@
+.class final Lcom/novaeditor/model/opticalflares/FlareOf$ElementoMutavel;
+.super Ljava/lang/Object;
+.source "r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/novaeditor/model/opticalflares/FlareOf;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "ElementoMutavel"
+.end annotation
+
+
+# instance fields
+.field private nome:Ljava/lang/String;
+
+.field private oculto:Z
+
+.field private final params:Ljava/util/HashMap;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/HashMap<",
+            "Ljava/lang/Integer;",
+            "Lcom/novaeditor/model/opticalflares/ValorOf;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private solo:Z
+
+.field private tipo:Ljava/lang/Integer;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    const-string v0, ""
+
+    .line 6
+    iput-object v0, p0, Lcom/novaeditor/model/opticalflares/FlareOf$ElementoMutavel;->nome:Ljava/lang/String;
+
+    .line 8
+    new-instance v0, Ljava/util/HashMap;
+
+    .line 10
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+
+    .line 13
+    iput-object v0, p0, Lcom/novaeditor/model/opticalflares/FlareOf$ElementoMutavel;->params:Ljava/util/HashMap;
+
+    .line 15
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getNome()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/novaeditor/model/opticalflares/FlareOf$ElementoMutavel;->nome:Ljava/lang/String;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public final getOculto()Z
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Lcom/novaeditor/model/opticalflares/FlareOf$ElementoMutavel;->oculto:Z
+
+    .line 3
+    return p0
+.end method
+
+.method public final getParams()Ljava/util/HashMap;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/HashMap<",
+            "Ljava/lang/Integer;",
+            "Lcom/novaeditor/model/opticalflares/ValorOf;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object p0, p0, Lcom/novaeditor/model/opticalflares/FlareOf$ElementoMutavel;->params:Ljava/util/HashMap;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public final getSolo()Z
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Lcom/novaeditor/model/opticalflares/FlareOf$ElementoMutavel;->solo:Z
+
+    .line 3
+    return p0
+.end method
+
+.method public final getTipo()Ljava/lang/Integer;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/novaeditor/model/opticalflares/FlareOf$ElementoMutavel;->tipo:Ljava/lang/Integer;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public final setNome(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    iput-object p1, p0, Lcom/novaeditor/model/opticalflares/FlareOf$ElementoMutavel;->nome:Ljava/lang/String;
+
+    .line 6
+    return-void
+.end method
+
+.method public final setOculto(Z)V
+    .locals 0
+
+    .line 1
+    iput-boolean p1, p0, Lcom/novaeditor/model/opticalflares/FlareOf$ElementoMutavel;->oculto:Z
+
+    .line 3
+    return-void
+.end method
+
+.method public final setSolo(Z)V
+    .locals 0
+
+    .line 1
+    iput-boolean p1, p0, Lcom/novaeditor/model/opticalflares/FlareOf$ElementoMutavel;->solo:Z
+
+    .line 3
+    return-void
+.end method
+
+.method public final setTipo(Ljava/lang/Integer;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/novaeditor/model/opticalflares/FlareOf$ElementoMutavel;->tipo:Ljava/lang/Integer;
+
+    .line 3
+    return-void
+.end method

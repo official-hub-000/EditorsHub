@@ -1,0 +1,174 @@
+.class public final Leia;
+.super Ljava/lang/Object;
+.source "r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d"
+
+
+# instance fields
+.field public final a:J
+
+.field public final b:J
+
+
+# direct methods
+.method public constructor <init>(JJ)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    iput-wide p1, p0, Leia;->a:J
+
+    .line 6
+    iput-wide p3, p0, Leia;->b:J
+
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 7
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p0, p1, :cond_0
+
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    instance-of v1, p1, Leia;
+
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-nez v1, :cond_1
+
+    .line 10
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, Leia;
+
+    .line 13
+    iget-wide v3, p1, Leia;->a:J
+
+    .line 15
+    iget-wide v5, p0, Leia;->a:J
+
+    .line 17
+    invoke-static {v5, v6, v3, v4}, Lhi1;->d(JJ)Z
+
+    .line 20
+    move-result v1
+
+    .line 21
+    if-nez v1, :cond_2
+
+    .line 23
+    return v2
+
+    .line 24
+    :cond_2
+    iget-wide v3, p0, Leia;->b:J
+
+    .line 26
+    iget-wide p0, p1, Leia;->b:J
+
+    .line 28
+    invoke-static {v3, v4, p0, p1}, Lhi1;->d(JJ)Z
+
+    .line 31
+    move-result p0
+
+    .line 32
+    if-nez p0, :cond_3
+
+    .line 34
+    return v2
+
+    .line 35
+    :cond_3
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    sget v0, Lhi1;->m:I
+
+    .line 3
+    iget-wide v0, p0, Leia;->a:J
+
+    .line 5
+    invoke-static {v0, v1}, Ljava/lang/Long;->hashCode(J)I
+
+    .line 8
+    move-result v0
+
+    .line 9
+    mul-int/lit8 v0, v0, 0x1f
+
+    .line 11
+    iget-wide v1, p0, Leia;->b:J
+
+    .line 13
+    invoke-static {v1, v2}, Ljava/lang/Long;->hashCode(J)I
+
+    .line 16
+    move-result p0
+
+    .line 17
+    add-int/2addr p0, v0
+
+    .line 18
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 4
+
+    .line 1
+    iget-wide v0, p0, Leia;->a:J
+
+    .line 3
+    invoke-static {v0, v1}, Lhi1;->j(J)Ljava/lang/String;
+
+    .line 6
+    move-result-object v0
+
+    .line 7
+    iget-wide v1, p0, Leia;->b:J
+
+    .line 9
+    invoke-static {v1, v2}, Lhi1;->j(J)Ljava/lang/String;
+
+    .line 12
+    move-result-object p0
+
+    .line 13
+    const-string v1, ", selectionBackgroundColor="
+
+    .line 15
+    const-string v2, ")"
+
+    .line 17
+    const-string v3, "SelectionColors(selectionHandleColor="
+
+    .line 19
+    invoke-static {v3, v0, v1, p0, v2}, Lp46;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 22
+    move-result-object p0
+
+    .line 23
+    return-object p0
+.end method

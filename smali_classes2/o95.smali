@@ -1,0 +1,51 @@
+.class public abstract Lo95;
+.super Ljava/lang/Object;
+.source "r8-map-id-e6b0407961694d703291d31b2574df16c319706a17fd650927e331bd66b66e0d"
+
+
+# static fields
+.field public static final a:Lml6;
+
+.field public static final b:Lhe1;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    const-string v0, "io.ktor.client.plugins.HttpRequestLifecycle"
+
+    .line 3
+    invoke-static {v0}, Lol6;->c(Ljava/lang/String;)Lml6;
+
+    .line 6
+    move-result-object v0
+
+    .line 7
+    sput-object v0, Lo95;->a:Lml6;
+
+    .line 9
+    new-instance v0, Lm25;
+
+    .line 11
+    const/16 v1, 0x1a
+
+    .line 13
+    invoke-direct {v0, v1}, Lm25;-><init>(I)V
+
+    .line 16
+    const-string v1, "RequestLifecycle"
+
+    .line 18
+    invoke-static {v0, v1}, Lhv1;->D(Lss4;Ljava/lang/String;)Lhe1;
+
+    .line 21
+    move-result-object v0
+
+    .line 22
+    sput-object v0, Lo95;->b:Lhe1;
+
+    .line 24
+    return-void
+.end method
